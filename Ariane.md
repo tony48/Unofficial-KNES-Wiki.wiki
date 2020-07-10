@@ -1,5 +1,12 @@
 
-| Launch Vehicle | Boosters | First Stage | Second Stage | Third Stage |
-| -------------- | -------- | ----------- | ------------ | ----------- |
-| Ariane 1       |          | L140        | L33          | H8          |
-| Ariane 2       |          | L140        | L33          | H10         |
+| Launch Vehicle | Boosters        | First Stage | Second Stage | Third Stage |
+| -------------- | --------------- | ----------- | ------------ | ----------- |
+| Ariane 1       |                 | L140        | L33          | H8          |
+| Ariane 2       |                 | L140        | L33          | H10         |
+| Ariane 3       | 2x PAP          | L140        | L33          | H10         |
+| Ariane 40      |                 | L220        | L33          | H10         |
+| Ariane 42P     | 2x PAP          | L220        | L33          | H10         |
+| Ariane 44P     | 4x PAP          | L220        | L33          | H10         |
+| Ariane 42L     | 2x PAL          | L220        | L33          | H10         |
+| Ariane 44L     | 4x PAL          | L220        | L33          | H10         |
+| Ariane 44LP    | 2x PAP + 2x PAL | L220        | L33          | H10         |
