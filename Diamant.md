@@ -3,8 +3,8 @@ Diamant was the first French orbital rocket. On 26 November 1965, the Diamant su
 | Launch Vehicle | First Stage | Second Stage | Third Stage |
 | -------------- | ----------- | ------------ | ----------- |
 | Diamant A      | Émeraude    | Topaze       | P064        |
-| Diamant B      | Améthyste   | Topaze       | P068        |
-| Diamant BP4    | Améthyste   | Rita         | P068        |
+| Diamant B      | Améthyste   | Topaze       | P064        |
+| Diamant BP4    | Améthyste   | Rita         | P064        |
 
 ### Unflown
 
