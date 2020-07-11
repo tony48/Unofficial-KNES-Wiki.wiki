@@ -5,6 +5,6 @@
 
 ## CEV
 
-## StarRider
+## SpaceRider
 
 ## Solaris Capsule
