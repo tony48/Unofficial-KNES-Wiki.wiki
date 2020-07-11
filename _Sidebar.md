@@ -3,7 +3,7 @@
 * [Diamant (Diomede)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-(Diomede))
   * [Diamant A](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-A)
   * [Diamant B](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-B)
-  * [Diamant BP4]
+  * [Diamant BP4](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-BP4)
   * [Diamant 2]
   * [Super Diamant]
   * [Super Diamant Améthyste]
