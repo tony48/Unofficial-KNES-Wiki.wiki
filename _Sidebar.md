@@ -53,7 +53,6 @@
       * [Extended]
       * [Cargo]  
   * [IXV - SpaceRider (StarRider)]
-  * [StarWatcher]
   * [Hermes]
 
 * [Resupply Vehicles](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Resupply-Vehicles)
