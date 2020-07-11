@@ -1,19 +1,18 @@
 ### Launch Vehicles
 ---------------------
-* [Pierres Précieuses]
-  * [Diamant (Diomede)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-(Diomede))
-    * [Diamant A](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-A)
-    * [Diamant B]
-    * [Diamant BP4]
-    * [Diamant 2]
-    * [Super Diamant]
-    * [Super Diamant Améthyste]
-    * [Hyper Diamant]
-    * [Advanced Diamant]
-    * [Diamant BC]
-    * [Diamant L433]
-    * [Black Diamant]
-  * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
+* [Diamant (Diomede)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-(Diomede))
+  * [Diamant A](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-A)
+  * [Diamant B]
+  * [Diamant BP4]
+  * [Diamant 2]
+  * [Super Diamant]
+  * [Super Diamant Améthyste]
+  * [Hyper Diamant]
+  * [Advanced Diamant]
+  * [Diamant BC]
+  * [Diamant L433]
+  * [Black Diamant]
+* [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
 
 * [Ariane](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane)
   * [Ariane 1](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-1)
