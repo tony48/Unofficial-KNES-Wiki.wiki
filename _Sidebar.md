@@ -1,6 +1,6 @@
 ### Launch Vehicles
 ---------------------
-* [Diamant (Diodeme)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-(Diomede))
+* [Diamant (Diomede)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-(Diomede))
   * [Diamant A](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-A)
 * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
 * [Ariane](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane)
