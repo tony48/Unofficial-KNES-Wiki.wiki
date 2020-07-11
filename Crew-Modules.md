@@ -7,4 +7,4 @@
 
 ## SpaceRider
 
-## Solaris Capsule
+## Solaris Capsule (Minotaur)
