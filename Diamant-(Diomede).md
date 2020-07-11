@@ -4,17 +4,17 @@ Diamant was the first French orbital rocket. On 26 November 1965, the Diamant su
 | -------------- | ----------- | ------------ | ----------- |
 | Diamant A      | Flashy      | Insurgent    | Mutineer    |
 | Diamant B      | Bulky       | Insurgent    | Mutineer    |
-| Diamant BP4    | Bulky       | Rita         | Mutineer    |
+| Diamant BP4    | Bulky       | Obelix       | Mutineer    |
 
 ### Unflown
 
 | Launch Vehicle | Boosters | First Stage | Second Stage | Third Stage | Fourth Stage |
 | -------------- | -------- | ----------- | ------------ | ----------- | ------------ |
-| Diamant 2      |          | P10         | Topaze       | Mutineer    |              |
-| Super Diamant  |          | P16         | Topaze       | Mutineer    |              |
-| Super Diamant Améthyste | | Bulky       | Topaze       | Mutineer    |              |
-| Hyper Diamant  | 4x P03   | P16         | P10          | P6          | Mutineer     |
-| Advanced Diamant |        | Coralie     | P10          | P6          | Mutineer     |
-| Diamant BC     |          | Bulky       | P6           | Mutineer    |              |
-| Black Diamant  |          | Coralie     | Black Arrow Second Stage | Mutineer        |              |
-| L433           |          | P16         | P10          | P6          | Mutineer         |
+| Diamant 2      |          | Dumby       | Insurgent    | Mutineer    |              |
+| Super Diamant  |          | Chunky      | Insurgent    | Mutineer    |              |
+| Super Diamant Améthyste | | Bulky       | Insurgent    | Mutineer    |              |
+| Hyper Diamant  | 4x Hector   | Chunky      | Dumby        | Stocky      | Mutineer     |
+| Advanced Diamant |        | Penelope    | Dumby        | Stocky      | Mutineer     |
+| Diamant BC     |          | Bulky       | Stocky       | Mutineer    |              |
+| Black Diamant  |          | Penelope    | Myrtille     | Mutineer    |              |
+| L433           |          | Chunky      | Dumby        | Stocky      | Mutineer         |
