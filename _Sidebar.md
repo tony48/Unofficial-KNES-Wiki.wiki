@@ -16,6 +16,9 @@
     * [Black Diamant]
 
   * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
+    * [Turquoise]
+    * [Turquoise C]
+    * [Turquoise H]
 
 * [Vulcain & Carmen](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-&-Carmen)
 
