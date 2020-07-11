@@ -2,6 +2,7 @@
 ---------------------
 * [Diamant (Diomede)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-(Diomede))
   * [Diamant A](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-A)
+* [Vulcain & Carmen](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-&-Carmen)
 * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
 * [Ariane](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane)
   * [Ariane 1](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-1)
