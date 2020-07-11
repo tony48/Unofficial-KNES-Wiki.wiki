@@ -20,7 +20,15 @@
     * [Turquoise C]
     * [Turquoise H]
 
-* [Vulcain & Carmen](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-&-Carmen)
+* [Vulcain & Carmen (Heracles & Calypso)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-&-Carmen)
+  * [Carmen (Calypso)]
+    * [Carmen]
+    * [Carmen Extended]
+  * [Vulcain C]
+  * [Vulcain H]
+  * [Vulcain P]
+  * [Super Vulcain (Bacchus)]
+  * [Super Vulcain B (Super Heracles)]
 
 * [Ariane](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane)
   * [Ariane 1](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-1)
