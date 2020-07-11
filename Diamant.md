@@ -14,7 +14,7 @@ Diamant was the first French orbital rocket. On 26 November 1965, the Diamant su
 | Super Diamant  |          | P16         | Topaze       | P064        |              |
 | Super Diamant Améthyste | | Améthyste   | Topaze       | P064        |              |
 | Hyper Diamant  | 4x P03   | P16         | P10          | P6          | P064         |
-| Advanced Diamant |        | H125        | P10          | P6          | P064         |
+| Advanced Diamant |        | Coralie     | P10          | P6          | P064         |
 | Diamant BC     |          | Améthyste   | P6           | P064        |              |
-| Black Diamant  |          | H125        | M09?         | P064        |              |
+| Black Diamant  |          | Coralie     | Black Arrow Second Stage | P064        |              |
 | L433           |          | P16         | P10          | P6          | P064         |
