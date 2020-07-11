@@ -10,6 +10,9 @@
   * [Ariane 4](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-4)
   * [Ariane 5](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5)
   * [Ariane 6](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-6)
+* [Sondes](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Sondes)
+  * [Varinka](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Varinka)
+  * [Viska](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Viska)
 
 ### Spacecraft
 --------------
