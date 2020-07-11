@@ -1,6 +1,6 @@
 ### Launch Vehicles
 ---------------------
-* ["Pierres Précieuses"]
+* [Pierres Précieuses]
   * [Diamant (Diomede)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-(Diomede))
     * [Diamant A](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-A)
     * [Diamant B]
