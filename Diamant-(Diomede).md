@@ -2,19 +2,19 @@ Diamant was the first French orbital rocket. On 26 November 1965, the Diamant su
 
 | Launch Vehicle | First Stage | Second Stage | Third Stage |
 | -------------- | ----------- | ------------ | ----------- |
-| Diamant A      | Émeraude    | Topaze       | P064        |
-| Diamant B      | Améthyste   | Topaze       | P064        |
-| Diamant BP4    | Améthyste   | Rita         | P064        |
+| Diamant A      | Flashy      | Insurgent    | Mutineer    |
+| Diamant B      | Bulky       | Insurgent    | Mutineer    |
+| Diamant BP4    | Bulky       | Rita         | Mutineer    |
 
 ### Unflown
 
 | Launch Vehicle | Boosters | First Stage | Second Stage | Third Stage | Fourth Stage |
 | -------------- | -------- | ----------- | ------------ | ----------- | ------------ |
-| Diamant 2      |          | P10         | Topaze       | P064        |              |
-| Super Diamant  |          | P16         | Topaze       | P064        |              |
-| Super Diamant Améthyste | | Améthyste   | Topaze       | P064        |              |
-| Hyper Diamant  | 4x P03   | P16         | P10          | P6          | P064         |
-| Advanced Diamant |        | Coralie     | P10          | P6          | P064         |
-| Diamant BC     |          | Améthyste   | P6           | P064        |              |
-| Black Diamant  |          | Coralie     | Black Arrow Second Stage | P064        |              |
-| L433           |          | P16         | P10          | P6          | P064         |
+| Diamant 2      |          | P10         | Topaze       | Mutineer    |              |
+| Super Diamant  |          | P16         | Topaze       | Mutineer    |              |
+| Super Diamant Améthyste | | Bulky       | Topaze       | Mutineer    |              |
+| Hyper Diamant  | 4x P03   | P16         | P10          | P6          | Mutineer     |
+| Advanced Diamant |        | Coralie     | P10          | P6          | Mutineer     |
+| Diamant BC     |          | Bulky       | P6           | Mutineer    |              |
+| Black Diamant  |          | Coralie     | Black Arrow Second Stage | Mutineer        |              |
+| L433           |          | P16         | P10          | P6          | Mutineer         |
