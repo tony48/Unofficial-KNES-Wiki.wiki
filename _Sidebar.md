@@ -14,9 +14,6 @@
     * [Diamant L433]
     * [Black Diamant]
   * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
-    * [Turquoise]
-    * [Turquoise C]
-    * [Turquoise H]
 
 * [Ariane](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane)
   * [Ariane 1](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-1)
@@ -24,8 +21,6 @@
   * [Ariane 3](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-3)
   * [Ariane 4](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-4)
   * [Ariane 5](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5)
-    * [Ariane 5G]
-    * [Ariane 5ECA]
   * [Ariane 50 (Concept)]
 
 * [DLA]
@@ -35,9 +30,7 @@
 * [Diogene]
 
 * [Vulcain & Carmen (Heracles & Calypso)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-&-Carmen)
-  * [Carmen (Calypso)]
-    * [Carmen]
-    * [Carmen Extended]
+  * [Carmen (Calypso)]    
   * [Vulcain C]
   * [Vulcain H]
   * [Vulcain P]
