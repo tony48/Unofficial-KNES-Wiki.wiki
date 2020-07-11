@@ -23,8 +23,6 @@
   * [Ariane 50 (Concept)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-50)
 
 * [DLA]
-  * [DLA-P]
-  * [DLA-S]
 
 * [Diogene](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diogene)
 
