@@ -12,7 +12,7 @@
   * [Ariane 6](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-6)
 * [Sondes](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Sondes)
   * [Véronique (Varinka)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Varinka)
-  * [Vesta (Viska)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Viska)
+  * [Vesta (Viska)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vesta-(Viska))
 
 ### Spacecraft
 --------------
