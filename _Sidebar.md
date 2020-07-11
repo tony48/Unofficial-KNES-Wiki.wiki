@@ -27,7 +27,6 @@
     * [Ariane 5G]
     * [Ariane 5ECA]
   * [Ariane 50 (Concept)]
-  * [Ariane 6](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-6)
 
 * [DLA]
   * [DLA-P]
