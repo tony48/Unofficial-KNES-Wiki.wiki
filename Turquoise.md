@@ -5,4 +5,4 @@
 | Turquoise C    | 4x Chunky   | Chunky      | Dumby        | Stocky      |
 | Turquoise H    | 4x Chunky   | Chunky      | Dumby        | Themis      |
 
-## Basic Building Guide
+## Basic Build Guide
