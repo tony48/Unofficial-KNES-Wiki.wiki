@@ -1,7 +1,6 @@
 <img align="right" width="200" src="https://user-images.githubusercontent.com/35108858/87234196-bcea2f00-c39c-11ea-93fe-ea8c461b0a2e.png">
 
-Diamant A was the first French orbital launch system and the first satellite launcher not built by the United States or the USSR. Out of a total of 12 launch attempts to be performed between 1965 and 1975, 9 of these were successful.
-
+Diamant A was the first French orbital launch system and the first satellite launcher not built by the United States or the USSR. Only four Diamant A were launched, and only 3 were successful.
 ## Basic Build Guide
 
 * AGI-D "Loop" Decoupler
