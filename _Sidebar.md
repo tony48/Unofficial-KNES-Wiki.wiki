@@ -1,16 +1,29 @@
 ### Launch Vehicles
 ---------------------
-* [Diamant (Diomede)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-(Diomede))
-  * [Diamant A](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-A)
+* ["Pierres Précieuses"]
+  * [Diamant (Diomede)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-(Diomede))
+    * [Diamant A](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-A)
+  * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
 * [Vulcain & Carmen](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-&-Carmen)
-* [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
 * [Ariane](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane)
   * [Ariane 1](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-1)
   * [Ariane 2](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-2)
   * [Ariane 3](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-3)
   * [Ariane 4](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-4)
+    *[Ariane 40]
+    *[Ariane 42]
+      *[Ariane 42P]
+      *[Ariane 42L]
+    *[Ariane 44]
+      *[Ariane 44P]
+      *[Ariane 44L]
+      *[Ariane 44LP]
   * [Ariane 5](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5)
+    * [Ariane 5G]
+    * [Ariane 5ECA]
+    * [Ariane 54L (Concept)]
   * [Ariane 6](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-6)
+
 * [Sondes](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Sondes)
   * [Véronique (Varinka)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/V%C3%A9ronique-(Varinka))
   * [Vesta (Viska)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vesta-(Viska))
