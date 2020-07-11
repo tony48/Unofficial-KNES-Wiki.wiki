@@ -20,7 +20,7 @@
   * [Ariane 3](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-3)
   * [Ariane 4](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-4)
   * [Ariane 5](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5)
-  * [Ariane 50 (Concept)]
+  * [Ariane 50 (Concept)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-50)
 
 * [DLA]
   * [DLA-P]
