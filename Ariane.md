@@ -12,3 +12,14 @@
 | Ariane 44LP    | 2x PAP + 2x PAL | L220        | L33          | H10         |
 | Ariane 5 G/G+/GS/ES | 2x EAP     | EPC         | EPS          |             |
 | Ariane 5 ECA | 2x EAP     | EPC         | ESC          |             |
+
+### Unflown
+
+| Launch Vehicle | Boosters        | First Stage | Second Stage |
+| -------------- | --------------- | ----------- | ------------ |
+| Ariane 50      |                 | L220N       | H45          |
+| Ariane 52P     | 2x PAP          | L220N       | H45          |
+| Ariane 54P     | 4x PAP          | L220N       | H45          |
+| Ariane 52L     | 2x PAL          | L220N       | H45          |
+| Ariane 54L     | 4x PAL          | L220N       | H45          |
+| Ariane 54LP    | 2x PAP + 2x PAL | L220N       | H45          |
