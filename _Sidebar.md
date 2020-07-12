@@ -7,7 +7,7 @@
   * [Diamant 2](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-2)
   * [Super Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Super-Diamant)
   * [Super Diamant Améthyste]
-  * [Hyper Diamant]
+  * [Hyper Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Hyper-Diamant)
   * [Advanced Diamant]
   * [Diamant BC]
   * [Diamant L433]
