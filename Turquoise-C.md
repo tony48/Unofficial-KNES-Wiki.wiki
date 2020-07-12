@@ -19,5 +19,5 @@ The Turquoise C is an heavier version of the Turquoise launcher, adding four sid
 
 ### Boosters
 * 4x KEREB-H "Dr-Strange" Radial Decoupler
-* 4x KEREB-D "Chunky" P16 Booster
+* **4x KEREB-D "Chunky" P16 Booster**
   * 4x KEREB-D "Hat" Nosecone
