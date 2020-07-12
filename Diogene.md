@@ -4,3 +4,6 @@
 | -------------------------- | ----------- | ------------ | ----------- |
 | Diogene (First Concept)    | Flashy      | Pistache     | Nano        |
 | Diogene 1 (Second Concept) | Chunky      | Dumby        | Pistache    |
+
+## Basic Build Guide
+
