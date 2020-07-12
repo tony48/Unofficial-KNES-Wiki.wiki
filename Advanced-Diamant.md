@@ -1,4 +1,4 @@
-<img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87244282-60d6e780-c43c-11ea-8a9e-1b44f03aed3e.png
+<img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87246276-ac918d00-c44c-11ea-907a-210d61aab8ca.png
 ">
 
 The Advanced Diamant replaces the Hyper Diamant's solid fuel first stage wth a liquid fuel one.
@@ -12,8 +12,8 @@ The Advanced Diamant replaces the Hyper Diamant's solid fuel first stage wth a l
 
 ### Third Stage
 * KEREB-D "Fomenter" Decoupler
-* 0.9375m Fairing
-* KEREB-D "Stocky" P6 Booster
+* KEREB-B "Walace" Fairing
+* KEREB-D "Obelix" P4 Booster
 
 ### Second Stage
 * KEREB-D "Agitator" Decoupler
