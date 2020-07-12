@@ -2,7 +2,7 @@
 
 ### Fuel Levels
 
-For some variants of Ariane 4, you need to remove some fuel from the first stage or the TWR will be lower than 1.
+On some variants of Ariane 4, fuel was removed to get a TWR over 1. For best results, follow the recommandations below, which are based on real numbers.
 
 ### Variants
 
