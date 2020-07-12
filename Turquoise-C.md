@@ -1,17 +1,17 @@
 <img align="right" width="450" src="https://user-images.githubusercontent.com/68129075/87249967-6a734600-c462-11ea-94fd-40a0bd26f528.png">
 
-The Turquoise C is an heavier version of the Turquoise launcher, adding four side boosters to the first stage. Those side boosters actually are the same as the first stage. The fairing is also extended.
+The Turquoise C is an heavier version of the Turquoise launcher, adding four side boosters to the first stage. Those side boosters actually are the same as the first and second stage. The fairing is also extended.
 
 ## Basic Build Guide
 
 ### Third Stage
 * AGI-D "Loop" Decoupler
-* 0.9375m Fairing
-* KEREB-D "Stocky" P6 Booster
+* KEREB-D "Walace" Fairing
+* KEREB-D "Obelix" P4 Booster
 
 ### Second Stage
 * KEREB-D "Agitator" Decoupler
-* KEREB-D "Dumby" P10 Booster
+* KEREB-D "Chunky" P16 Booster
 
 ### First Stage
 * KEREB-D "Agitator" Decoupler
