@@ -54,3 +54,4 @@ Diogene (DIamant hydrOGENE) was a rocket based on Diamant, with cryogenic stages
 ### First Stage
 * KEREB-D "Agitator" Decoupler
 * KEREB-D "Chunky" P16 Booster
+  * 4x 45° KEREB-D "Iconoclast" Fin
