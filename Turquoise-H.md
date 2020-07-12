@@ -13,7 +13,7 @@ The Turquoise H is an heavier version of the Turquoise C launcher with an new, m
 
 ### Second Stage
 * KEREB-D "Agitator" Decoupler
-* KEREB-D "Dumby" P10 Booster
+* KEREB-D "Chunky" P16 Booster
 
 ### First Stage
 * KEREB-D "Agitator" Decoupler
