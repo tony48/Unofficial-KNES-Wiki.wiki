@@ -36,9 +36,11 @@
 * Ariane L-220 "Valkyrie" Stage
   * 4x 0°  L3S "Goblin" Separatron
 
-
+### Ariane 4 Variants
 <img width="100" src="https://user-images.githubusercontent.com/68129075/87247891-cc2db300-c456-11ea-80b6-1f76a2b74f86.png">
 <img width="123" src="https://user-images.githubusercontent.com/68129075/87247922-f3848000-c456-11ea-8cbc-fb3d276d57e2.png">
 <img width="100" src="https://user-images.githubusercontent.com/68129075/87247966-29c1ff80-c457-11ea-9695-21951cd8d960.png">
 <img width="123" src="https://user-images.githubusercontent.com/68129075/87247977-3e05fc80-c457-11ea-99cf-0d5bdada8a74.png">
 <img width="99.5" src="https://user-images.githubusercontent.com/68129075/87247941-0434f600-c457-11ea-8df4-19dc8453250c.png">
+
+From left to right: Ariane 42P, 42L, 44P, 44L and 44LP
