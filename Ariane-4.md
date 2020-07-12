@@ -1,4 +1,4 @@
- Ariane 4 is heavily based on Ariane 3, with an extended first stage. There is 6 different boosters configurations for Ariane 4, depending on the nature of the boosters (P for solid and L for liquid). This rocket was thus extremely versayile ! It's still Ariane's most produced and launched rocket, with 116 flights. It's also very reliable with only 3 failures.
+ Ariane 4 is heavily based on Ariane 3, with an extended first stage and a wider fairing. There is 6 different boosters configurations for Ariane 4, depending on the nature of the boosters (P for solid and L for liquid). This rocket was thus extremely versayile ! It's still Ariane's most produced and launched rocket, with 116 flights. It's also very reliable with only 3 failures.
 
 
 | Variants       | Boosters        | 
@@ -16,8 +16,8 @@
 
 ### Third Stage
 * Payload Adapter K-125 "Kylda"
-* 1.875m Fairing
-* Probe Core "Minus" Avionics System
+* 2.5m Fairing
+* Probe Core AR4 "Baudry" Avionics System
 * H10 "Belenos" Fuel Tank
 * HM7 "Zebulon" Liquid Fuel Engine
   * 2x 0°  Mk-61 "Zorg" RCS Pod
