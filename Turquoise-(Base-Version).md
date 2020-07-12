@@ -1,6 +1,6 @@
 <img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87245543-6fc29780-c446-11ea-8826-bd2e3af8c6c7.png">
 
-//description//
+The Turquoise is a simple all-solid launcher.
 
 ## Basic Build Guide
 
