@@ -1,4 +1,4 @@
-<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87243304-3e8d9b80-c435-11ea-8ce0-13b15e8cdf8f.png
+<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87243524-efe10100-c436-11ea-9810-136d9b6e8b77.png
 ">
 
 The Super Diamant would have been an improved version of the Diamant 2 rocket, with an improved first stage solid fuel booster.
