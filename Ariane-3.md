@@ -1,4 +1,4 @@
-<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87247228-c03ff200-c452-11ea-996f-ba93b81961ab.png">
+<img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87247228-c03ff200-c452-11ea-996f-ba93b81961ab.png">
 
 Ariane 3 is heavily based on Ariane 2, with two strap-on solid fuel boosters, the PAPs. Surprisingly enough, Ariane 3 first flew two years before Ariane 2...
 
