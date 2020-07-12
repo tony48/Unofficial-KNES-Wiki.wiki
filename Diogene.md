@@ -37,7 +37,7 @@ Diogene (DIamant hydrOGENE) was a rocket based on Diamant, with cryogenic stages
 
 ## Diogene 1 (Later Concept)
 
-<img align="right" width="150" src="https://user-images.githubusercontent.com/35108858/87251320-d17c0500-c438-11ea-830f-8d6641f9b90e.png">
+<img align="right" width="150" src="https://user-images.githubusercontent.com/35108858/87251730-dee6be80-c43b-11ea-9044-463ab2a30f6f.png">
 
 ### Third Stage
 * AGI-D "Loop" Decoupler
