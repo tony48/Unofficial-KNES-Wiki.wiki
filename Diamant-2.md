@@ -1,21 +1,24 @@
-<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87243304-3e8d9b80-c435-11ea-8ce0-13b15e8cdf8f.png
+<img align="right" width="150" src="https://user-images.githubusercontent.com/35108858/87251873-d0e56d80-c43c-11ea-98ef-db57d287dbc0.png
 ">
 
-Diamant 2 would have been an improved version of the Diamant A/B rockets, with a new solid fuel booster first stage.
+Diamant 2 is an improved version of Diamant A/B, with a solid first stage, and cryogenic second and third stages.
 
 ## Basic Build Guide
 
 ### Third Stage
 * AGI-D "Loop" Decoupler
 * KEREB-D "Assiduous" fairing
-* KEREB-D "Mutineer" P064 Booster
+* KEREB-D "Baby" Fuel Tank
+* KEREB-D "Olaf" Cryogenic Engine
 
 ### Second Stage
 * KEREB-D "Fomenter" Decoupler
 * KEREB-D "Administrator" avionics
-* KEREB-D "Insurgent" Booster
+* KEREB-D "TinyBoi" Fuel Tank
+* H2 "Crinkle" Cryogenic Engine (Bare variant)
 
 ### First Stage
-* KEREB-D "Agitator" Decoupler
-* **KEREB-D "Dumby" P10 Booster**
+* KEREB-D "Fomenter" Decoupler
+* Knes Fairing (0.9375m)
+* KEREB-D "Dumby" P10 Booster
   * 4x KEREB-D "Iconoclast" Fin
