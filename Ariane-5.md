@@ -49,7 +49,7 @@
 
  Ariane 5 is also known to be capable of dual-payload launches, thanks to the Sylda payload adapter !
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87249625-68a88300-c460-11ea-80f1-efc66403c4ef.png">
-<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87249539-ee77fe80-c45f-11ea-8569-8afab705c0f1.png">
-<img align="right" width="180" src="https://user-images.githubusercontent.com/68129075/87249051-2467b380-c45d-11ea-86fe-7c69795150c6.png">
-<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87249041-13b73d80-c45d-11ea-9801-294237e3c9d8.png">
+<img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87249625-68a88300-c460-11ea-80f1-efc66403c4ef.png">
+<img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87249539-ee77fe80-c45f-11ea-8569-8afab705c0f1.png">
+<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87249051-2467b380-c45d-11ea-86fe-7c69795150c6.png">
+<img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87249041-13b73d80-c45d-11ea-9801-294237e3c9d8.png">
