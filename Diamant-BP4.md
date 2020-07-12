@@ -16,7 +16,7 @@ Diamant BP4 is an improved Diamant B with the shorter but wider P4 'Obelix' boos
 
 ### First Stage
 * KEREB-D "Agitator" Decoupler
-* **KEREB-D "Bulky" Fuel Tank**
+* KEREB-D "Bulky" Fuel Tank
 * KEREB-D "Riotous" Engine
   * 2x 45° KEREB-D "Reactionary" Fin
   * 2x 45° KEREB-D "Iconoclast" Fin
