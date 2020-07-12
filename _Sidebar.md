@@ -8,7 +8,7 @@
   * [Super Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Super-Diamant)
   * [Hyper Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Hyper-Diamant)
   * [Advanced Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Advanced-Diamant)
-  * [Black Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Black-Diomede,-a-french-style-Black-Diamant)
+  * [Black Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Black-Diamant)
 * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
   * [Turquoise (Base Version)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise-(Base-Version))
   * [Turquoise C](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise-C)
