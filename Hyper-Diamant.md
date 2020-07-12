@@ -18,7 +18,6 @@ The Hyper Diamant takes from the Diamant BP4, the Diamant 2 and the Super Diaman
 ### Second Stage
 * KEREB-D "Agitator" Decoupler
 * KEREB-D "Dumby" P10 Booster
-  * 4x KEREB-D "Iconoclast" Fin
 
 ### First Stage
 * KEREB-D "Agitator" Decoupler
