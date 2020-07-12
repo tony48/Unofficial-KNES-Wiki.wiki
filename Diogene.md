@@ -91,3 +91,4 @@ Diogene (DIamant hydrOGENE) was a rocket based on Diamant, with cryogenic stages
 ### Boosters
 * KEREB-H "Weak" Radial Decoupler
 * KEREB-D "Chunky" P16 Booster
+* KEREB-D "Hat" NoseCone
