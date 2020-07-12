@@ -6,7 +6,7 @@
 | Diogene 1 (Second Concept) | Chunky      | Dumby        | Pistache    |
 
 ## Basic Build Guide
-<img align="right" width="100" src="https://user-images.githubusercontent.com/35108858/87250375-557ebe80-c432-11ea-9ccd-6d2a2822f724.png">
+<img align="right" width="150" src="https://user-images.githubusercontent.com/35108858/87250375-557ebe80-c432-11ea-9ccd-6d2a2822f724.png">
 
 ## Diogene (Old Concept)
 
