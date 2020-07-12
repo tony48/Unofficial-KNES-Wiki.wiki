@@ -22,4 +22,5 @@ The Hyper Diamant takes from the Diamant BP4, the Diamant 2 and the Super Diaman
 * KEREB-D "Chunky" P16 Booster
 
 ### Boosters
+* 4x KEREB-H "Weak" Radial Decoupler
 * 4x KEREB-D "Hector" P03 Booster
