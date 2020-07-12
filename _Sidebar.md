@@ -10,6 +10,9 @@
   * [Advanced Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Advanced-Diamant)
   * [Black Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Black-Diamant)
 * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
+  * [Turquoise]
+  * [Turquoise C]
+  * [Turquoise H]
 
 * [Ariane](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane)
   * [Ariane 1](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-1)
