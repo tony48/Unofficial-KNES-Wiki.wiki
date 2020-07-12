@@ -58,9 +58,6 @@ Diogene (DIamant hydrOGENE) was a rocket based on Diamant, with cryogenic stages
 * KEREB-D "Chunky" P16 Booster
   * 4x 45° KEREB-D "Iconoclast" Fin
 
-
-
-
 <br />
 <br />
 <br />
@@ -72,4 +69,25 @@ Diogene (DIamant hydrOGENE) was a rocket based on Diamant, with cryogenic stages
 <br />
 
 ## Diogene 2
-<img align="right" width="300" src="https://user-images.githubusercontent.com/35108858/87254382-3db63300-c450-11ea-9ed9-7f72856396a2.png">
+<img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/87254382-3db63300-c450-11ea-9ed9-7f72856396a2.png">
+
+### Third Stage
+* AGI-D "Loop" Decoupler
+* Payload Adapter K-0625 "Kylda"
+* Knes Fairing (0.9375m)
+* KEREB-D "Blender" avionics
+* M-09 "Pistache" FuelTank
+* H2 "Crinkle" Cryogenic Engine
+
+### Second Stage
+* KEREB-D "Agitator" Decoupler
+* KEREB-D "Dumby" P10 Booster
+
+### First Stage
+* KEREB-D "Agitator" Decoupler
+* Adapter K-09735 "Both"
+* P40 "Vespa" Booster
+
+### Boosters
+* KEREB-H "Weak" Radial Decoupler
+* KEREB-D "Chunky" P16 Booster
