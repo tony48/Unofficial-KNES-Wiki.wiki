@@ -15,6 +15,8 @@ For some variants of Ariane 4, you need to remove some fuel from the first stage
 | Ariane 44L     | 4x PAL          | 100%                      |
 | Ariane 44LP    | 2x PAP + 2x PAL | 100%                      |
 
+**Please note that only the 42P and 44P have fins.**
+
 <img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87247576-e49cce00-c454-11ea-9d8e-a4f2a13ef35d.png">
 
 ## Basic Build Guide - Ariane 40
