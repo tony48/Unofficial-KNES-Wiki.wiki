@@ -2,10 +2,11 @@ Diogene (DIamant hydrOGENE) was a rocket based on Diamant, with cryogenic stages
 
 ## Variants
 
-| Launch Vehicle             | First Stage | Second Stage | Third Stage |
-| -------------------------- | ----------- | ------------ | ----------- |
-| Diogene (First Concept)    | Flashy      | Pistache     | Nano        |
-| Diogene 1 (Second Concept) | Chunky      | Dumby        | Pistache    |
+| Launch Vehicle             | Boosters | First Stage | Second Stage | Third Stage |
+| -------------------------- | -------- | ----------- | ------------ | ----------- |
+| Diogene (First Concept)    |          | Flashy      | Pistache     | Nano        |
+| Diogene 1 (Second Concept) |          | Chunky      | Dumby        | Pistache    |
+| Diogene 2                  | 2x Chunky | Vespa      | Dumby        | Pistache    |
 
 ## Basic Build Guide
 <img align="right" width="150" src="https://user-images.githubusercontent.com/35108858/87250375-557ebe80-c432-11ea-9ccd-6d2a2822f724.png">
@@ -34,6 +35,7 @@ Diogene (DIamant hydrOGENE) was a rocket based on Diamant, with cryogenic stages
 
 
 
+<br />
 
 ## Diogene 1 (Later Concept)
 
@@ -55,3 +57,19 @@ Diogene (DIamant hydrOGENE) was a rocket based on Diamant, with cryogenic stages
 * KEREB-D "Agitator" Decoupler
 * KEREB-D "Chunky" P16 Booster
   * 4x 45° KEREB-D "Iconoclast" Fin
+
+
+
+
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
+## Diogene 2
+<img align="right" width="300" src="https://user-images.githubusercontent.com/35108858/87254382-3db63300-c450-11ea-9ed9-7f72856396a2.png">
