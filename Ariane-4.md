@@ -36,8 +36,9 @@
 * Ariane L-220 "Valkyrie" Stage
   * 4x 0°  L3S "Goblin" Separatron
 
-<img width="100" src="https://user-images.githubusercontent.com/68129075/87247830-76590b00-c456-11ea-8ab1-4a890ef51d86.png">
-<img width="100" src="(https://user-images.githubusercontent.com/68129075/87247831-76f1a180-c456-11ea-82f9-c22646183194.png">
-<img width="100" src="(https://user-images.githubusercontent.com/68129075/87247832-778a3800-c456-11ea-893b-07da48e1320c.png">
-<img width="100" src="https://user-images.githubusercontent.com/68129075/87247833-7822ce80-c456-11ea-86cb-94cd58079ccf.png">
-<img width="100" src="https://user-images.githubusercontent.com/68129075/87247834-78bb6500-c456-11ea-9954-6cc5293d2cc3.png">
+
+<img width="100" src="https://user-images.githubusercontent.com/68129075/87247891-cc2db300-c456-11ea-80b6-1f76a2b74f86.png">
+<img width="123" src="https://user-images.githubusercontent.com/68129075/87247922-f3848000-c456-11ea-8cbc-fb3d276d57e2.png">
+<img width="100" src="https://user-images.githubusercontent.com/68129075/87247966-29c1ff80-c457-11ea-9695-21951cd8d960.png">
+<img width="123" src="https://user-images.githubusercontent.com/68129075/87247977-3e05fc80-c457-11ea-99cf-0d5bdada8a74.png">
+<img width="100" src="https://user-images.githubusercontent.com/68129075/87247941-0434f600-c457-11ea-8df4-19dc8453250c.png">
