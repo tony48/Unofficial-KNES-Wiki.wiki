@@ -8,7 +8,7 @@ Ariane 2 is heavily based on Ariane 1, with an extended H10 upper stage. Surpris
 * Payload Adapter K-125 "Kylda"
 * 1.875m Fairing
 * Probe Core "Minus" Avionics System
-* H10 "Belenos" Fuel Tank
+* **H10 "Belenos" Fuel Tank**
 * HM7 "Zebulon" Liquid Fuel Engine
   * 2x 0°  Mk-61 "Zorg" RCS Pod
   * 2x 90° L3S "Leprechaun" Separatron
