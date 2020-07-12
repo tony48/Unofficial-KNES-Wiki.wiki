@@ -17,7 +17,7 @@
 ### Third Stage
 * Payload Adapter K-125 "Kylda"
 * 2.5m Fairing
-* Probe Core AR4 "Baudry" Avionics System
+* **Probe Core AR4 "Baudry" Avionics System**
 * H10 "Belenos" Fuel Tank
 * HM7 "Zebulon" Liquid Fuel Engine
   * 2x 0°  Mk-61 "Zorg" RCS Pod
@@ -33,7 +33,7 @@
 
 ### First Stage
 * Decoupler G2500
-* Ariane L-220 "Valkyrie" Stage
+* **Ariane L-220 "Valkyrie" Stage**
   * 4x 0°  L3S "Goblin" Separatron
 
 ### Ariane 4 Variants
