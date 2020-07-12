@@ -11,7 +11,7 @@
   * [Black Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Black-Diamant)
 * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
   * [Turquoise (Base Version)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise-(Base-Version))
-  * [Turquoise C]
+  * [Turquoise C](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise-C)
   * [Turquoise H]
 
 * [Ariane](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane)
