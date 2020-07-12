@@ -46,6 +46,6 @@ For some variants of Ariane 4, you need to remove some fuel from the first stage
 <img width="123" src="https://user-images.githubusercontent.com/68129075/87247922-f3848000-c456-11ea-8cbc-fb3d276d57e2.png">
 <img width="100" src="https://user-images.githubusercontent.com/68129075/87247966-29c1ff80-c457-11ea-9695-21951cd8d960.png">
 <img width="123" src="https://user-images.githubusercontent.com/68129075/87247977-3e05fc80-c457-11ea-99cf-0d5bdada8a74.png">
-<img width="99.5" src="https://user-images.githubusercontent.com/68129075/87247941-0434f600-c457-11ea-8df4-19dc8453250c.png">
+<img width="99.5" src="https://user-images.githubusercontent.com/35108858/87250197-46e3d780-c431-11ea-9a57-b82d35879025.png">
 
 From left to right: Ariane 42P, 42L, 44P, 44L and 44LP
