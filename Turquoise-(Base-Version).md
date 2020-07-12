@@ -1,17 +1,17 @@
-<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87245543-6fc29780-c446-11ea-8826-bd2e3af8c6c7.png">
+<img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87249961-67785580-c462-11ea-83d1-0ea9d5b228ec.png">
 
-The Turquoise is a simple all-solid launcher.
+The Turquoise is a simple all-solid launcher using the same booster as first and second stage.
 
 ## Basic Build Guide
 
 ### Third Stage
 * AGI-D "Loop" Decoupler
-* 0.9375m Fairing
-* KEREB-D "Stocky" P6 Booster
+* KEREB-D "Walace" Fairing
+* KEREB-D "Obelix" P4 Booster
 
 ### Second Stage
 * KEREB-D "Agitator" Decoupler
-* KEREB-D "Dumby" P10 Booster
+* KEREB-D "Chunky" P16 Booster
 
 ### First Stage
 * KEREB-D "Agitator" Decoupler
