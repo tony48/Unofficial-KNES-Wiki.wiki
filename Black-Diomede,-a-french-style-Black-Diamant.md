@@ -1,7 +1,7 @@
 <img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87245221-f629aa00-c443-11ea-8bd6-281ad2ca5131.png
 ">
 
-An interesting launcher, sanding somewhere between the Diamant and the British Black Arrow.
+An interesting launcher, sanding somewhere between the Diamant and the British Black Arrow. This craft is a french-style variant concept created by the mod's author.
 
 ## Basic Build Guide
 
