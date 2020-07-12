@@ -6,12 +6,9 @@
   * [Diamant BP4](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-BP4)
   * [Diamant 2](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-2)
   * [Super Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Super-Diamant)
-  * [Super Diamant Améthyste]
   * [Hyper Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Hyper-Diamant)
   * [Advanced Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Advanced-Diamant)
-  * [Diamant BC]
-  * [Diamant L433]
-  * [Black Diamant]
+  * [Black Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Black-Diamant)
 * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
 
 * [Ariane](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane)
