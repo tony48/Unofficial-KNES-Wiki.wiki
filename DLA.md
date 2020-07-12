@@ -9,3 +9,9 @@ The DLA was designed in two versions DLA-P and DLA-S. DLA-P, the smaller variant
 
 
 ## Basic Build Guide
+
+## DLA-S First stage
+* Ariane 5 "EAP" Solid Fuel Booster
+
+## DLA-S Second stage, DLA-P First stage
+* P35 Solid Fuel Booster
