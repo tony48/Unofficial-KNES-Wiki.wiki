@@ -1,4 +1,4 @@
-<img align="right" width="450" src="https://user-images.githubusercontent.com/68129075/87245776-7e11b300-c448-11ea-9ef8-ad4787df9de0.png">
+<img align="right" width="450" src="https://user-images.githubusercontent.com/68129075/87249966-69421900-c462-11ea-9116-4fa49d64c92c.png">
 
 The Turquoise H is an heavier version of the Turquoise C launcher with an new, more efficient cryogenic liquid fuel upper stage and a wider fairing.
 
