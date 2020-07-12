@@ -25,5 +25,3 @@ The Advanced Diamant replaces the Hyper Diamant's solid fuel first stage wth a l
 * **C-H125 Fuel tank**
 * **C-SL12 "Penelope" Rocket Engine**
   * 4x KEREB-D "Iconoclast" Fin
-
-
