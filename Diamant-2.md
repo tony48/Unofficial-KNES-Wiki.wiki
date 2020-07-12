@@ -17,5 +17,5 @@ Diamant 2 would have been an improved version of the Diamant A/B rockets, with a
 
 ### First Stage
 * KEREB-D "Agitator" Decoupler
-* KEREB-D "Dumby" P10 Booster
+* **KEREB-D "Dumby" P10 Booster**
   * 4x KEREB-D "Iconoclast" Fin
