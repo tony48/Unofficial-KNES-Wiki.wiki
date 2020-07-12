@@ -1,10 +1,31 @@
-# Variants
+## Variants
 
 | Launch Vehicle             | First Stage | Second Stage | Third Stage |
 | -------------------------- | ----------- | ------------ | ----------- |
 | Diogene (First Concept)    | Flashy      | Pistache     | Nano        |
 | Diogene 1 (Second Concept) | Chunky      | Dumby        | Pistache    |
 
-# Basic Build Guide
+## Basic Build Guide
+<img align="right" width="100" src="https://user-images.githubusercontent.com/35108858/87250375-557ebe80-c432-11ea-9ccd-6d2a2822f724.png">
 
-## Diogene
+## Diogene (Old Concept)
+
+### Third Stage
+
+* AGI-D "Loop" Decoupler
+* KEREB-D "Assiduous" fairing
+* KEREB-D "Nano" Fuel Tank
+* KEREB-D "Olaf" Cryogenic Engine
+
+### Second Stage
+* KEREB-D "Fomenter" Decoupler
+* Knes fairing (0.9375m)
+* M-09 "Pistache" FuelTank
+* H2 "Crinkle" Cryogenic Engine
+
+### First Stage 
+* KEREB-D "Agitator" Decoupler
+* KEREB-D "Flashy" Fuel Tank
+* KEREB-D "Riotous" Engine
+  * 2x 45° KEREB-D "Reactionary" Fin
+  * 2x 45° KEREB-D "Iconoclast" Fin
