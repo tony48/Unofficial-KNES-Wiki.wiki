@@ -10,16 +10,19 @@ Ariane 1 was born on Christmas Eve, 1979, and marked the beginning of the Europe
 * Probe Core "Minus" Avionics System
 * H8 "Taranis" Fuel Tank
 * HM7 "Zebulon" Liquid Fuel Engine
-
+  * 2x 0°  Mk-61 "Zorg" RCS Pod
+  * 2x 90° L3S "Leprechaun" Separatron
 
 ### Second Stage
-* KEREB-D "Fomenter" Decoupler
-* KEREB-D "Administrator" avionics
-* KEREB-D "Insurgent" Booster
+* Decoupler G1875
+* L33 "Toutatis" Fuel Tank
+  * 2x 105° L3S "Leprechaun" Separatron
+* L-33 "Byrding" Liquid Fuel Engine
+  * 2x 60°  L3S "Lilliputian" Separatron
+  * 2x 120° L3S "Lilliputian" Separatron
 
 ### First Stage
-* KEREB-D "Agitator" Decoupler
-* KEREB-D "Flashy" Fuel Tank
-* KEREB-D "Riotous" Engine
-  * 2x 45° KEREB-D "Reactionary" Fin
-  * 2x 45° KEREB-D "Iconoclast" Fin
+* Decoupler G2500
+* Ariane L-140 "Drakkar" Stage
+  * 4x 0°  L3S "Goblin" Separatron
+  * 4x 45° KEREB-D "Beauty" Fin
