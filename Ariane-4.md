@@ -10,7 +10,7 @@ For some variants of Ariane 4, you need to remove some fuel from the first stage
 | -------------- | --------------- | ------------------------- |
 | Ariane 40      | N/A             | 70%                       |
 | Ariane 42P     | 2x PAP          | 90%                       |
-| Ariane 42L     | 2x PAL          | 80/90%                    |
+| Ariane 42L     | 2x PAL          | 90%                    |
 | Ariane 44P     | 4x PAP          | 100%                      |
 | Ariane 44L     | 4x PAL          | 100%                      |
 | Ariane 44LP    | 2x PAP + 2x PAL | 100%                      |
