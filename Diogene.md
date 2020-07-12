@@ -1,3 +1,5 @@
+Diogene
+
 ## Variants
 
 | Launch Vehicle             | First Stage | Second Stage | Third Stage |
