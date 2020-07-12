@@ -35,3 +35,6 @@
 * Decoupler G2500
 * Ariane L-220 "Valkyrie" Stage
   * 4x 0°  L3S "Goblin" Separatron
+
+<img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87247576-e49cce00-c454-11ea-9d8e-a4f2a13ef35d.png">
+<img align="left" width="100" src="https://user-images.githubusercontent.com/68129075/87247576-e49cce00-c454-11ea-9d8e-a4f2a13ef35d.png">
