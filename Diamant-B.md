@@ -15,7 +15,7 @@ Diamant B is an improved Diamant A with a more powerful first stage. All launche
 
 ### First Stage
 * KEREB-D "Agitator" Decoupler
-*** KEREB-D "Bulky" Fuel Tank**
+**KEREB-D "Bulky" Fuel Tank**
 * KEREB-D "Riotous" Engine
   * 2x 45° KEREB-D "Reactionary" Fin
   * 2x 45° KEREB-D "Iconoclast" Fin
