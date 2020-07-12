@@ -12,7 +12,6 @@ Diamant was the first French orbital rocket family. On 26 November 1965, a Diama
 | -------------- | -------- | ----------- | ------------ | ----------- | ------------ |
 | Diamant 2      |          | Dumby       | TinyBoi      | Baby        |              |
 | Super Diamant  |          | Chunky      | Insurgent    | Mutineer    |              |
-| Super Diamant Améthyste | | Bulky       | Insurgent    | Mutineer    |              |
 | Hyper Diamant  | 4x Hector | Chunky     | Dumby        | Obelix      | Mutineer     |
 | Advanced Diamant |        | Penelope    | Dumby        | Obelix      | Mutineer     |
 | Black Diamant  |          | Penelope    | Black Arrow Second Stage | Mutineer |     |
