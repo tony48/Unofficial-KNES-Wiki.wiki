@@ -5,8 +5,8 @@
 
 # Descent Modules (DM)
 
-<img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87251939-9d700680-c46f-11ea-8c96-1d78bc046251.png">
-<img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87252153-2dfb1680-c471-11ea-89a7-7c5236a7d79f.png">
+<img align="right" width="185" src="https://user-images.githubusercontent.com/68129075/87251939-9d700680-c46f-11ea-8c96-1d78bc046251.png">
+<img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87252153-2dfb1680-c471-11ea-89a7-7c5236a7d79f.png">
 
 ## MRK DM
 
@@ -31,6 +31,9 @@
 * MRK-2b Heatshield
 
 # Service Modules
+
+ The Service Modules are fitted with everything that your capsule ever wanted: propulsion systems, cargo space, extra supplies, power unit, communication hardware... The MRK comes with 3 different SMs, each having a particular purpose.
+
 ## Rescue SM
 
  The Rescue Service Module is the baseline SM for the MRK lifeboat. This SM comes with attachement for two RCS thrusters, an antenna and a solar panel. It's also fitted with solid fuel Separatrons.
