@@ -8,6 +8,7 @@
   * [Super Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Super-Diamant)
   * [Hyper Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Hyper-Diamant)
   * [Advanced Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Advanced-Diamant)
+  * [Diamant Hydrogene]
   * [Black Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Black-Diamant)
   * [L433](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/L433)
 * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
@@ -21,11 +22,16 @@
   * [Ariane 3](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-3)
   * [Ariane 4](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-4)
   * [Ariane 5](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5)
-  * [Ariane 5R (Concept)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5R)
+  * [Ariane 5 Concepts](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5R)
+  * [Ariane 6]
+  * [Ariane 6 Concepts]
+
 
 * [DLA](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/DLA)
 
 * [Diogene](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diogene)
+  * [Diogene 1]
+  * [Diogene 2]
 
 * [Vulcain & Carmen (Heracles & Calypso)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-(Heracles)-&-Carmen-(Calypso))
   * [Carmen (Calypso)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Carmen-(Calypso))
