@@ -29,7 +29,7 @@
 
 * [Vulcain & Carmen (Heracles & Calypso)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-(Heracles)-&-Carmen-(Calypso))
   * [Carmen (Calypso)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Carmen-(Calypso))
-  * [Vulcain C]
+  * [Vulcain C](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain--C-(Heracles-C))
   * [Vulcain H]
   * [Vulcain P]
   * [Super Vulcain (Bacchus)]
