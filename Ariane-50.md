@@ -15,39 +15,28 @@ On some variants of Ariane 50, fuel was removed to get a TWR over 1. For best re
 | Ariane 54L     | 4x PAL          | 100%                      |
 | Ariane 54LP    | 2x PAP + 2x PAL | 100%                      | 
 
-**Please note that only the 42P and 44P have fins.**
+<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87352637-b0600500-c55b-11ea-945a-850a9c1cbe19.png">
 
-<img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87247576-e49cce00-c454-11ea-9d8e-a4f2a13ef35d.png">
-
-## Basic Build Guide - Ariane 40
-
-### Third Stage
-* Payload Adapter K-125 "Kylda"
-* 2.5m Fairing
-* **Probe Core AR4 "Baudry" Avionics System**
-* H10 "Belenos" Fuel Tank
-* HM7 "Zebulon" Liquid Fuel Engine
-  * 2x 0°  Mk-61 "Zorg" RCS Pod
-  * 2x 90° L3S "Leprechaun" Separatron
+## Basic Build Guide - Ariane 50
 
 ### Second Stage
-* Decoupler G1875
-* L33 "Toutatis" Fuel Tank
-  * 2x 105° L3S "Leprechaun" Separatron
-* L-33 "Byrding" Liquid Fuel Engine
-  * 2x 60°  L3S "Lilliputian" Separatron
-  * 2x 120° L3S "Lilliputian" Separatron
+* Payload Adapter K-125 "Kylda"
+* 2.5m Fairing
+* Probe Core "Hera" Avionics System
+* H45 "BigBoi" Fuel Tank
+* HM60 "Themis" Liquid Fuel Engine
+  * 4x 0° L3S "Leprechaun" Separatron
 
 ### First Stage
 * Decoupler G2500
-* **Ariane L-220 "Valkyrie" Stage**
+* Ariane L-220N "Valkyrie" Stage
   * 4x 0°  L3S "Goblin" Separatron
 
 ### Ariane 4 Variants
-<img width="100" src="https://user-images.githubusercontent.com/68129075/87247891-cc2db300-c456-11ea-80b6-1f76a2b74f86.png">
-<img width="123" src="https://user-images.githubusercontent.com/68129075/87247922-f3848000-c456-11ea-8cbc-fb3d276d57e2.png">
-<img width="100" src="https://user-images.githubusercontent.com/68129075/87247966-29c1ff80-c457-11ea-9695-21951cd8d960.png">
-<img width="123" src="https://user-images.githubusercontent.com/68129075/87247977-3e05fc80-c457-11ea-99cf-0d5bdada8a74.png">
-<img width="100" src="https://user-images.githubusercontent.com/35108858/87250197-46e3d780-c431-11ea-9a57-b82d35879025.png">
+<img width="100" src="https://user-images.githubusercontent.com/68129075/87353196-a38fe100-c55c-11ea-83d4-fc7c2675c3f6.png">
+<img width="123" src="https://user-images.githubusercontent.com/68129075/87353200-a559a480-c55c-11ea-948d-243821298e25.png">
+<img width="100" src="https://user-images.githubusercontent.com/68129075/87353230-b1ddfd00-c55c-11ea-8bcd-04f9b05e0c08.png">
+<img width="122" src="https://user-images.githubusercontent.com/68129075/87353238-b60a1a80-c55c-11ea-867d-7a3839519691.png">
+<img width="122" src="https://user-images.githubusercontent.com/68129075/87353248-b9050b00-c55c-11ea-922f-9db03704af9e.png">
 
-From left to right: Ariane 42P, 42L, 44P, 44L and 44LP
+From left to right: Ariane 52P, 52L, 54P, 54L and 54LP
