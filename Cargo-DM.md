@@ -3,7 +3,7 @@
 <img align="right" width="185" src="https://user-images.githubusercontent.com/68129075/87252172-4cf9a880-c471-11ea-8bcd-d561ca2093ce.png">
 
 
- The Cargo variant of the MRK DM has no seats. Actually, it's not designed for you to seat inside at all, since this variant is only meant to carry cargo around. Liek the baseline version, it's said to be reusable, but you may not want to ask the usual four-legged passenger. You could strip-off the escape tower, but the blunt nose of the capsule may not be very helpfull while passing Max-Q...
+ The Cargo variant of the MRK DM has no seats. Actually, it's not designed for you to seat inside at all, since this variant is only meant to carry cargo around. Like the baseline version, it's said to be reusable, but the flying guinea pigs might have their own view on that. You could strip-off the escape tower, but the blunt nose of the capsule may not be very helpfull while passing Max-Q...
 
 ## Build Guide
 
