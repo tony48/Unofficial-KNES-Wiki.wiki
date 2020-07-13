@@ -22,7 +22,7 @@
 * Decoupler G2500
 * 3.75m Fairing
 * Ariane 5 EPC
-* EP-37 Engine Plate (part of the Making History DLC)
+* EP-37 Engine Plate (Needs Making History or Restock+)
 * 4x Ariane 5 "Vulcain" Liquid Fuel Engine (Bare)
 
 <br />
