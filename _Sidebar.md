@@ -28,7 +28,7 @@
 * [Diogene](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diogene)
 
 * [Vulcain & Carmen (Heracles & Calypso)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-(Heracles)-&-Carmen-(Calypso))
-  * [Carmen (Calypso)]    
+  * [Carmen (Calypso)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Carmen-(Calypso))
   * [Vulcain C]
   * [Vulcain H]
   * [Vulcain P]
