@@ -14,11 +14,11 @@
 
 ### Second Stage
 * Decoupler G1875
-* Heracles "Arcas" Stage
+* **Heracles "Arcas" Stage**
 
 ### First Stage
 * Decoupler G2500
-* MR-250 "Dark" Stack Quad-Coupler
-* 4x MLF-24 "Carissa" Extended Fuel Tank
+* **MR-250 "Dark" Stack Quad-Coupler**
+* **4x MLF-24 "Carissa" Extended Fuel Tank**
   * L3S "Leprechaun" Separatron
 * 4x M-R12 "Calypso" Rocket Engine
