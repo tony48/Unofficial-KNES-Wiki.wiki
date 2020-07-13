@@ -32,7 +32,7 @@
   * [Vulcain C](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain--C-(Heracles-C))
   * [Vulcain P](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-P)
   * [Vulcain H](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-H)
-  * [Bacchus](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Super-Vulcain-(Bacchus))
+  * [Bacchus](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Bacchus)
   * [Super Vulcain B (Super Heracles)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Super-Vulcain-B-(Super-Heracles))
 
 * Sounding Rockets
