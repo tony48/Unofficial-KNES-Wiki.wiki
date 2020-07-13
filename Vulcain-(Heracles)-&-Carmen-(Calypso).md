@@ -6,5 +6,5 @@
 | Vulcain C        | Arcas       | Penelope     | Obelix      |
 | Vulcain P        | Arcas       | Dumby        | Obelix      |
 | Vulcain H        | Arcas       | Penelope     | HM4-125     |
-| Bacchus          | 4x Calypso  | Calypso      | Myrtille    |
-| Supervulcain     | 4x Carissa  | Arcas        | Penelope    |
+| Super Vulcain (Bacchus)          | 4x Calypso  | Calypso      | Myrtille    |
+| Super Vulcain B (Super Heracles)    | 4x Carissa  | Arcas        | Penelope    |
