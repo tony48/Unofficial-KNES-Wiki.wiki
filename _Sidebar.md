@@ -25,7 +25,8 @@
   * [Ariane 5 Concepts](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5R)
   * [Ariane 6]
   * [Ariane 6 Concepts]
-
+    * [Ariane 6 "Quadri-Vulcain"]
+    * [Ariane 6 PPH]
 
 * [DLA](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/DLA)
   * [DLA-P & DLA-S](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/DLA-P-&-DLA-S)
