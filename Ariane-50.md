@@ -15,7 +15,7 @@ On some variants of Ariane 50, fuel was removed to get a TWR over 1. For best re
 | Ariane 54L     | 4x PAL          | 100%                      |
 | Ariane 54LP    | 2x PAP + 2x PAL | 100%                      | 
 
-<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87352637-b0600500-c55b-11ea-945a-850a9c1cbe19.png">
+<img align="right" width="120" src="https://user-images.githubusercontent.com/68129075/87352637-b0600500-c55b-11ea-945a-850a9c1cbe19.png">
 
 ## Basic Build Guide - Ariane 50
 
