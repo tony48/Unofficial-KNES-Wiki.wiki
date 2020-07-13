@@ -9,6 +9,7 @@
 * Payload Adapter K-0625 "Kylda"
 * 0.9375 Fairing
 * KEREB-D "Blender" Avionics 
+* KEREB-D "Stocky" P6 Booster
 
 ### Second Stage
 * KEREB-D "Agitator" 
