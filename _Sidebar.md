@@ -28,6 +28,9 @@
 
 
 * [DLA](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/DLA)
+  * [DLA-P & DLA-S]
+  * [DLS]
+  * [ESLM]
 
 * [Diogene](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diogene)
   * [Diogene 1]
