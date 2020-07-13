@@ -46,7 +46,6 @@ The DLA for Dérivé Léger Ariane (french for Light Ariane Derivative) was desi
 <br />
 <br />
 
-<br />
 
 <br />
 
