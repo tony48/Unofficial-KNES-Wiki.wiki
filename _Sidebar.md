@@ -35,7 +35,7 @@
   * [Bacchus](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Bacchus)
   * [Super Vulcain B (Super Heracles)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Super-Vulcain-B-(Super-Heracles))
 
-* Sounding Rockets
+* [Sounding Rockets](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Sounding-Rockets)
   * [Véronique (Varinka)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/V%C3%A9ronique-(Varinka))
   * [Vesta (Viska)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vesta-(Viska))
 
