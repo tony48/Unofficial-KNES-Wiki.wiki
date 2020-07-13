@@ -39,6 +39,8 @@
   * [Véronique (Varinka)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/V%C3%A9ronique-(Varinka))
   * [Vesta (Viska)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vesta-(Viska))
 
+* [Europa](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Europa)
+
 ### Spacecraft
 --------------
 * [Crew Modules](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Crew-Modules)
