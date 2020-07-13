@@ -17,8 +17,8 @@
 * 3.75m Fairing
 * Probe Core "Cortex" Avionics System
 
-<img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87355800-45193180-c561-11ea-9cea-a40d2f5a1d92.png">
-<img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87355820-4ea29980-c561-11ea-8db9-f446f85f8528.png">
+<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87355800-45193180-c561-11ea-9cea-a40d2f5a1d92.png">
+<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87355820-4ea29980-c561-11ea-8db9-f446f85f8528.png">
 
   * 2x 0°  L3S "Leprechaun" Separatron
   * 2x 90° Mk-61 "Zorg" RCS Pod
