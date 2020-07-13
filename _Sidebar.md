@@ -45,14 +45,7 @@
 --------------
 * [Crew Modules](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Crew-Modules)
   * [Viking]
-  * [Multi-Role Capsule (MRK)]
-    * [MRK Capsule]
-      * [MRK]
-      * [MRK Recovery]
-    * [MRK Service Modules]
-      * [Rescue]   
-      * [Extended]
-      * [Cargo]  
+  * [Multi-Role Capsule (MRK)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Multi-Role-Recovery-Capsule)
   * [IXV - SpaceRider (StarRider)]
   * [Hermes]
 
