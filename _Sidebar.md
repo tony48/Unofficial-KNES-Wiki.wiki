@@ -10,7 +10,7 @@
   * [Advanced Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Advanced-Diamant)
   * [Diamant Hydrogene](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-Hydrogene)
   * [Black Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Black-Diamant)
-  * [L433](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/L433)
+  * [L-433](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/L433)
 * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
   * [Turquoise (Base Version)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise-(Base-Version))
   * [Turquoise C](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise-C)
