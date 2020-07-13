@@ -8,8 +8,6 @@ The DLA for Dérivé Léger Ariane (french for Light Ariane Derivative) was desi
 | DLA-S      | Ariane 5 EAP       | P-80   | P-35    | H-4 "thor"|
 <img align="right" width="150" src="https://imgur.com/txcTkXA.png">
 
-<img align="right" width="120" src="https://imgur.com/TaPqdSw.png">
-
 ## Basic Build Guide
 
 ### DLA-P Third Stage / DLA-S Fourth Stage 
@@ -33,8 +31,26 @@ The DLA for Dérivé Léger Ariane (french for Light Ariane Derivative) was desi
 * Decoupler G1875 (White variant)
 * Ariane 5 "EAP" Solid Fuel Booster
 
+<br />
 
+<br />
 
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+<br />
+
+<br />
+
+<br />
+
+<img align="right" width="120" src="https://imgur.com/TaPqdSw.png">
 
 
 
