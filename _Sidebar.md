@@ -24,7 +24,7 @@
   * [Ariane 5 Concepts](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5R)
     * [Ariane 50]
     * [Ariane 5 C]
-    * [//Ariane 5 Heavy ou 500 ou Lunar//]
+    * [__Ariane 5 Heavy / 500__]
   * [Ariane 6]
   * [Ariane 6 Concepts]
     * [Ariane 6 "Quadri-Vulcain"]
