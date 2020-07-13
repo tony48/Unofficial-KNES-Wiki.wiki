@@ -8,7 +8,7 @@
   * [Super Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Super-Diamant)
   * [Hyper Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Hyper-Diamant)
   * [Advanced Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Advanced-Diamant)
-  * [Diamant Hydrogene]
+  * [Diamant Hydrogene](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-Hydrogene)
   * [Black Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Black-Diamant)
   * [L433](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/L433)
 * [Turquoise](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Turquoise)
