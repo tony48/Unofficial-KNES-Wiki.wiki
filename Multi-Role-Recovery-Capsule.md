@@ -26,7 +26,6 @@
 * Descent Module
   * Multi-Role Kapsule DM
   * OR Multi-Role Kapsule DM (Recovery)
-  * OR Multi-Role Cargo Kapsule DM
 * 2x MRk-1c Parachutes
 * MRK-2b Heatshield
 
