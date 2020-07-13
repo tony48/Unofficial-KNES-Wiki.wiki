@@ -21,7 +21,7 @@
   * [Ariane 3](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-3)
   * [Ariane 4](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-4)
   * [Ariane 5](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5)
-  * [Ariane 50 (Concept)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-50)
+  * [Ariane 5R (Concept)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5R)
 
 * [DLA](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/DLA)
 
