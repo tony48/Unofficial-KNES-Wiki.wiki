@@ -12,8 +12,8 @@ The DLA for Dérivé Léger Ariane (french for Light Ariane Derivative) was desi
 
 ### DLA-P Third Stage / DLA-S Fourth Stage 
 * Payload Adapter K125 "Kylda"
-* DLA-S= Knes Fairing (2.5m)/ DLA-P= KNES Fairing (1.875m)
-* DLA-S= Probe Core AR4 "Baudry" Avionics system / DLA-P= Probe Core "Minus" Avionics system
+* **DLA-S** = Knes Fairing (2.5m)/ **DLA-P** = KNES Fairing (1.875m)
+* **DLA-S** = Probe Core AR4 "Baudry" Avionics system / **DLA-P** = Probe Core "Minus" Avionics system
 * H4 "Thor" Fuel Tanks
 * HM7 "Zebulon" Liquid Fuel Engine
 * 2x L3S "Leprechaun" Separatron (On the side of HM7)
