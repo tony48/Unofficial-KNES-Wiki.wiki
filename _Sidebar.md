@@ -25,7 +25,7 @@
     * [Ariane 5 C](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5C)
     * [Ariane 50](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-50)
     * [Ariane 5 Heavy / 500]
-  * [Ariane 6]
+  * [Ariane 6](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-6)
   * [Ariane 6 Concepts]
     * [Ariane 6 "Quadri-Vulcain"]
     * [Ariane 6 PPH]
