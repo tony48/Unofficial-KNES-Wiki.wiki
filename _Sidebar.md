@@ -33,8 +33,6 @@
   * [ESLM](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/ESLM)
 
 * [Diogene](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diogene)
-  * [Diogene 1]
-  * [Diogene 2]
 
 * [Vulcain & Carmen (Heracles & Calypso)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vulcain-(Heracles)-&-Carmen-(Calypso))
   * [Carmen (Calypso)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Carmen-(Calypso))
