@@ -53,8 +53,10 @@
 
  This Cargo SM is a larger version of the MRK SM, featuring a wide enough cargo bay to fit your small sats inside. However, be aware that this cargo by is unpressurized. Try not to store some living beings in there... It also comes with a convenient amount of monoprop. to feed your orbital manoeuvering engines - the ones you nearly forgot to add before leaving. The solar panels are now mounted either sides.
 
+<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87317250-0a92a300-c527-11ea-9ef1-83b346f4c891.png">
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87313439-29db0180-c522-11ea-8cee-2b8ba7fa3f8d.png">
-<img  width="350" src="https://user-images.githubusercontent.com/68129075/87313913-d9b06f00-c522-11ea-91b8-b9e737a7cc57.png">
+<img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87313913-d9b06f00-c522-11ea-91b8-b9e737a7cc57.png">
+
 
 ### Bluid Guide
 * Multi-Role Kapsule Rescue SM
@@ -67,8 +69,9 @@
  
  The Extended SM is the more capable of the SMs variants. It's mainly based on the Cargo one, but some engineer figured out that this useless room inside would be more useful once full of propellant. You may now be able to reach the stars... or at least the Mun.
 
+<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87317917-ed120900-c527-11ea-9ee7-d48301fddad8.png">
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87314799-044ef780-c524-11ea-805c-dd1651366cfb.png">
-<img  width="350" src="https://user-images.githubusercontent.com/68129075/87314929-234d8980-c524-11ea-8f4d-0aa9e4725cb6.png">
+<img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87314929-234d8980-c524-11ea-8f4d-0aa9e4725cb6.png">
 
 ### Bluid Guide
 * Multi-Role Kapsule Rescue SM
