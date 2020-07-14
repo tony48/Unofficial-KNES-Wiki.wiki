@@ -53,7 +53,7 @@
 ### Spacecraft
 --------------
 * [Crew Modules](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Crew-Modules)
-  * [Viking]
+  * [Viking](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Viking)
   * [Multi-Role Capsule (MRK)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Multi-Role-Recovery-Capsule)
   * [IXV - SpaceRider (StarRider)]
   * [Hermes]
