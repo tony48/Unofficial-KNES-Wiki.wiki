@@ -15,7 +15,7 @@
 * Probe Core "Cortex" Avionics System
   * 2x 0°  L3S "Leprechaun" Separatron
   * 2x 90° Mk-61 "Zorg" RCS Pod
-* RE-I5 "Skipper" Liquid Fuel Engine (Truss Mount or Bare)
+* RE-L10 "Poodle" Liquid Fuel Engine (Truss Mount or Bare, offset up)
 
 <img align="right" width="170" src="https://user-images.githubusercontent.com/68129075/87410036-18e3cc00-c5c6-11ea-8e6a-0108d608fff8.png">
 <img align="right" width="170" src="https://user-images.githubusercontent.com/68129075/87410389-88f25200-c5c6-11ea-94ef-664f128461c1.png">
