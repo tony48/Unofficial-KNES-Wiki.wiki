@@ -2,7 +2,7 @@
 
  Viking fits well on top of the Carmen (Calypso) rocket, but it will obviously fell at home on any heavier Vulcain (Heracles) derived launcher. Just be sure to pack enough supplies before liftoff...
 
- There is a standard Service Module for Viking, but you can add any amouht of monoprop. you'd like, solar panels, or even a cryogenic cruising stage. Since that capsule is mainly fictionnal, nobody will hold it against you.
+ There is a standard Service Module for Viking, but you can add any amount of monoprop. you'd like, solar panels, or even a cryogenic cruising stage. Since that capsule is mainly fictionnal, nobody will hold it against you.
 
 
 
