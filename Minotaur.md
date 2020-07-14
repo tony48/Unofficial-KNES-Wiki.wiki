@@ -1,6 +1,6 @@
  The Minotaur Cargo capsule is basically an uncrewed (sane) version of the Viking capsule. By removing the seat and without the need of an escape tower, you may be able to pack in more than a lunch-box. However, since it's still launched on the Carmen rocket, you may also not. Thanks to the Minotaur, you can both send supplies up into orbit and bring them down. At least, it's what it is built for. 
 
- Just like the Viking, the Minotaur can be fitted with several different service modules. Since the onboard guinea-pig haven't complained about the lengh of the trip yet, you could also use a weaker, lighter propulsion module. Note however that with the proposed architectures, there is no docking port. If you want to dock to something, like a station, you'd prefer to use the last one.
+ Just like the Viking, the Minotaur can be fitted with several different service modules. Since the onboard guinea-pig haven't complained about the lengh of the trip yet, you could also use a weaker, lighter propulsion module. Note however that with the proposed architectures, there is no docking port. If you want to dock to something, like a station, you'd prefer to use the last one. And, as always: 
 
 ## Basic Build Guide
 
