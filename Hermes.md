@@ -15,11 +15,11 @@
 * Hera Grapple Robotic Arm
 * ECBM (for MRK)
 
-<img align="right" width="400" src="https://user-images.githubusercontent.com/68129075/87436192-ffa24600-c5ec-11ea-9efe-73a38b6fd161.png">
+<img align="right" width="500" src="https://user-images.githubusercontent.com/68129075/87436192-ffa24600-c5ec-11ea-9efe-73a38b6fd161.png">
 
 
 <br />
 
 <br />
 
-<img  width="600" src="https://user-images.githubusercontent.com/68129075/87436227-08931780-c5ed-11ea-9f94-1c49795ceff1.png">
+<img  width="1000" src="https://user-images.githubusercontent.com/68129075/87436227-08931780-c5ed-11ea-9f94-1c49795ceff1.png">
