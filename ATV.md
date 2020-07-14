@@ -25,16 +25,21 @@
 
 # ATV Modular Sections 
 
+<img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87474302-2e3b1380-c623-11ea-9cf5-a4e999f21a98.png">
+
 Those ATV segments can be added, removed, re-added, deleteed and finally piled-on on your various ATV-derived crafts. Whathever springs your mind is good, but you may want to know each part before stacking them one above the other. Some are useful to build space stations, others will just give you more room space or some bonus fuel supplies, and some may even have scientists on board ! Surely you'll find a way to make some sense out of that.
 
 In addition to those, you'll find another adapter, a Monopropellant fuel tank and battery section, to suit your different spacecraft's needs.
 
 ## Basic Build Guide
+
 ### ATV "Amaldi" Pressurised Module
 
  Well, it's a bit embarrassing actually: the Amaldi is not designed to be fitted with external hardware. All you have to do is to stack it atop or below any other section !
 
  "The ATV Pressurised Module can deliver dry cargo, water, compressed gas and propellant to a space station." It may explain why ESA used to use it to send such things to the ISS, on the real-life ATV cargo.
+
+<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87474512-8114cb00-c623-11ea-9045-8f7d0427b0a6.png">
 
 ### STEAM "Calypso" ScienceLab Module
 
