@@ -9,11 +9,10 @@
 ### Descent Module
 <img align="right" width="600" src="https://user-images.githubusercontent.com/68129075/87448621-5ebb8700-c5fc-11ea-8ca4-cf5dbe874763.png">
 
- * Launch Escape System "LastChance"
- * K06 "Arcas" Docking Port Jr.
+ * Small Nose Cone **OR** K0625 "Pingu" Endcap
  * Inline Parachute "Uncertain"
  * RCS "Hachimaki" Control-Unit
- * Command Pod "Viking"
+ * Cargo Pod "Minotaur"
  * Heatshield "Turtle" 
 
 ### Service Module
@@ -24,10 +23,11 @@
   * OR CL-R10 RCS Fuel tank
   * OR CL-R10 RCS Fuel tank
   * OR CL-R15 RCS Fuel tank
-  * ORM-09 "Cassis" FuelTank
+  * OR M-09 "Cassis" FuelTank
 * Propulsion System
   * C-09 "Viking" Service Module
   * OR H2 "Crinkie" Cryogenic Engine 
+  * OR L-07 "Racoon" Service Module **AND** K06 "Arcas" Docking Port Jr.
 * Power Unit
   * 2x OX-STAT Photovoltaic Panels (on H2 "Crinkie")
 
