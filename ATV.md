@@ -47,15 +47,19 @@ In addition to those, you'll find another adapter, a Monopropellant fuel tank an
 
   "No longer are you limited to research facilities only on Kerbin!  With the Mobile Processing Lab, you can conduct long-term experiments and ongoing research with the data you collect in the field.  Be sure to check back on your scientists from time to time, and transmit the results of their research home! This model is guaranteed to spontaneously combust less than previous models, and also has the equipment necessary to clean out and restore functionality to inoperable experiments." Both reassuring and scary, isn't it ?
 
+<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87474709-d0f39200-c623-11ea-9e09-5a8fcbad8979.png">
+
+
 ### STEAM "Laputa" ScienceLab Module
 
  This time, you may want to add something on the sides of the Laputa. You'll notice 4 weird-looking spots on the sides of Laputa, on which you might fix radiators, solar panols, or anything which might help with the onboard crystal reasearch (which, by the way, *are* fully legal).
 
   "The "Laputa" module is equiped with multi-user instrument for the fundamental study of the processes of nucleation and crystallisation of biological macro-molecules, and specifically, how these processes are influenced by gravity." If you understood that, you know how to use the Laputa.
 
-
 ### STEAM "Caravelle" Node Module
 
- If you wondered how to build a space station out of ATVs, that's how ! Thanks to the Caravelle (which, by the way, is available with 1, 2, 3 or 4 side nodes), you'll be able to build anything, as long as it requires ATVs and no more than 4 axis... 
+<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87474775-f2547e00-c623-11ea-84f4-14b561f7b01e.png">
+
+ If you wondered how to build a space station out of ATVs, that's how ! Thanks to the Caravelle (which, by the way, is available with 1, 2, 3 or 4 side nodes), you'll be able to build anything, as long as it requires ATVs and no more than 4 axis... To the Caravelle could be attached Cupolas, dormitories, science labs (yes, including the disreputable "crystal" lab), arriving cargos and leaving capsules. A whole world is within reach once you have a Caravelle docked to your station ! Plus, you have no alternatives, so you'd prefer to be ok with it.
 
  Each side nodes will perfectly suit an ECBM (active or passive) or a stock docking port (1.25m size). To sum up: enjoy !
