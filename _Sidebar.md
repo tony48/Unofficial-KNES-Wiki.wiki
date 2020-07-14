@@ -24,7 +24,7 @@
   * [Ariane 5 Concepts](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5R)
     * [Ariane 5C](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-5C)
     * [Ariane 50](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-50)
-    * [Ariane 500 & SH](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-540C)
+    * [Ariane 540C](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-540C)
   * [Ariane 6](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-6)
   * [Ariane 6 Concepts](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-6-Concepts)
     * [Ariane 6 "Quadri-Vulcain"](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-6-%22Quadri-Vulcain%22)
