@@ -4,9 +4,11 @@
 
 ## Basic Build Guide
 
-<img align="right" width="600" src="https://user-images.githubusercontent.com/68129075/87448621-5ebb8700-c5fc-11ea-8ca4-cf5dbe874763.png">
+
 
 ### Descent Module
+<img align="right" width="600" src="https://user-images.githubusercontent.com/68129075/87448621-5ebb8700-c5fc-11ea-8ca4-cf5dbe874763.png">
+
  * Launch Escape System "LastChance"
  * K06 "Arcas" Docking Port Jr.
  * Inline Parachute "Uncertain"
