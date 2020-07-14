@@ -27,7 +27,7 @@
 
 ## Basic Build Guide - Ariane 5 ECA
 
-<img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87249370-0602b780-c45f-11ea-949c-12f7a1a4f46b.png">
+<img align="right" width="230" src="https://user-images.githubusercontent.com/68129075/87249370-0602b780-c45f-11ea-949c-12f7a1a4f46b.png">
 
 ### Second Stage
 * Payload Adapter K-250 "Kyida" / Dual Payload Adapter K-375 "Kylda"
