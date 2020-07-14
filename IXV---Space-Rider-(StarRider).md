@@ -16,7 +16,7 @@
 * K06 "Arcas" Docking Port Jr.
 * SafeSystem 1.875/2.5 Abort Adapter
 
-<img align="right" width="400" src="https://user-images.githubusercontent.com/68129075/87430649-cca88400-c5e5-11ea-8610-d900a719da50.png">
+<img align="right" width="500" src="https://user-images.githubusercontent.com/68129075/87430649-cca88400-c5e5-11ea-8610-d900a719da50.png">
 
 <img width="200" src="https://user-images.githubusercontent.com/68129075/87427654-691c5780-c5e1-11ea-9e2e-c42966106def.png">
 <img  width="250" src="https://user-images.githubusercontent.com/68129075/87429198-b26da680-c5e3-11ea-89d7-d9440c29c088.png">
