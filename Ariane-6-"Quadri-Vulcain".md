@@ -1,6 +1,6 @@
 <img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87412008-c526b200-c5c8-11ea-8881-5a9f3a150b56.png">
 
- This Ariane 6 concept, described here as "Quadri-Vulcain" is a proposed Ariane 6 using no side boosters but 4 main engines. It's actualy very colse to Ariane 5C, but with only two stages.
+ This Ariane 6 concept, described here as "Quadri-Vulcain" is a proposed Ariane 6 using no side boosters but 4 main engines. It's actualy very close to Ariane 5C, but with only two stages.
 
  Obviously, this concepts will never fly since Ariane 62 and 64 have been selected as the next generation for Ariane. However, YOU can fly it whenever you want ! 
 
