@@ -37,7 +37,7 @@
 
 ## Basic Build Guide - Ariane 543C
 
-<img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87480798-5aa85d00-c62e-11ea-9ec9-39d1f726c9c9.png">
+<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87480798-5aa85d00-c62e-11ea-9ec9-39d1f726c9c9.png">
 
 ### Third Stage
 * Payload Adapter K-250 "Kyida" / Dual Payload Adapter K-375 "Kylda"
