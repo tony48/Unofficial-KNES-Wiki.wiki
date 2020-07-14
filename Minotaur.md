@@ -4,7 +4,7 @@
 
 ## Basic Build Guide
 
-<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87424395-273ce280-c5dc-11ea-9058-cc4fbf392b5f.png">
+<img align="right" width="400" src="https://user-images.githubusercontent.com/68129075/87447282-ae00b800-c5fa-11ea-98da-f4e266d74f6a.png">
 
 ### Descent Module
  * Launch Escape System "LastChance"
@@ -29,8 +29,8 @@
 * Power Unit
   * 2x OX-STAT Photovoltaic Panels (on H2 "Crinkie")
 
-<img width="130" src="https://user-images.githubusercontent.com/68129075/87446951-4185b900-c5fa-11ea-8d49-930bdb8591fa.png">
 <img width="130" src="https://user-images.githubusercontent.com/68129075/87426772-04143200-c5e0-11ea-965b-301ce9293d8f.png">
 <img width="150" src="https://user-images.githubusercontent.com/68129075/87425987-dbd80380-c5de-11ea-9495-97eb1d5e7650.png">
 <img width="150" src="https://user-images.githubusercontent.com/68129075/87426033-eeead380-c5de-11ea-9215-a1d926b11bc4.png">
 <img width="150" src="https://user-images.githubusercontent.com/68129075/87426046-f7dba500-c5de-11ea-8f2b-2e9642dd2c26.png">
+<img width="160" src="https://user-images.githubusercontent.com/68129075/87446951-4185b900-c5fa-11ea-8d49-930bdb8591fa.png">
