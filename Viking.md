@@ -18,9 +18,6 @@
  * Command Pod "Viking"
  * Heatshield "Turtle" 
 
-
-
-
 ### Service Module
 
 * KEREB-D "Agitator" Decoupler
@@ -29,7 +26,7 @@
   * OR CL-R10 RCS Fuel tank
   * OR CL-R10 RCS Fuel tank
   * OR CL-R15 RCS Fuel tank
-  * ORM-09 "Cassis" FuelTank
+  * OR M-09 "Cassis" FuelTank
 * Propulsion System
   * C-09 "Viking" Service Module
   * OR H2 "Crinkie" Cryogenic Engine 
