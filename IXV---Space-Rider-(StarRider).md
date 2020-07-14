@@ -13,5 +13,5 @@
 * SafeSystem 1.875/2.5 Abort Adapter
 
 <img width="200" src="https://user-images.githubusercontent.com/68129075/87427654-691c5780-c5e1-11ea-9e2e-c42966106def.png">
-<img  width="300" src="https://user-images.githubusercontent.com/68129075/87429198-b26da680-c5e3-11ea-89d7-d9440c29c088.png">
-<img  width="300" src="https://user-images.githubusercontent.com/68129075/87429367-f5c81500-c5e3-11ea-803f-f9d040aae29d.png">
+<img  width="250" src="https://user-images.githubusercontent.com/68129075/87429198-b26da680-c5e3-11ea-89d7-d9440c29c088.png">
+<img  width="250" src="https://user-images.githubusercontent.com/68129075/87429367-f5c81500-c5e3-11ea-803f-f9d040aae29d.png">
