@@ -14,9 +14,6 @@
  * Command Pod "Viking"
  * Heatshield "Turtle" 
 
-
-
-
 ### Service Module
 
 * KEREB-D "Agitator" Decoupler
