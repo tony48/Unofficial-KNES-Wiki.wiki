@@ -4,7 +4,7 @@
 
 ## Basic Build Guide
 
-<img align="right" width="400" src="https://user-images.githubusercontent.com/68129075/87448621-5ebb8700-c5fc-11ea-8ca4-cf5dbe874763.png">
+<img align="right" width="600" src="https://user-images.githubusercontent.com/68129075/87448621-5ebb8700-c5fc-11ea-8ca4-cf5dbe874763.png">
 
 ### Descent Module
  * Launch Escape System "LastChance"
