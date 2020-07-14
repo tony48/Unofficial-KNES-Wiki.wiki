@@ -80,4 +80,4 @@ Ariane 534C's First Stage basically consists of two Ariane 5 strapped on either 
   * EAP Nose Cone For Ariane 5
     * 8x Pushotron
 
-<img align="right" width="700" src="https://user-images.githubusercontent.com/68129075/87481592-f5556b80-c62f-11ea-9fff-f6a67689b4a8.png">
+<img align="left" width="700" src="https://user-images.githubusercontent.com/68129075/87481592-f5556b80-c62f-11ea-9fff-f6a67689b4a8.png">
