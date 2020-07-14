@@ -68,7 +68,6 @@
  
  The Extended SM is the more capable of the SMs variants. It's mainly based on the Cargo one, but some engineer figured out that this useless room inside would be more useful once full of propellant. You may now be able to reach the stars... or at least the Mun.
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87317917-ed120900-c527-11ea-9ee7-d48301fddad8.png">
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87314799-044ef780-c524-11ea-805c-dd1651366cfb.png">
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87314929-234d8980-c524-11ea-8f4d-0aa9e4725cb6.png">
 
