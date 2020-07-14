@@ -2,14 +2,9 @@
 
  Whathever you want to build in an ATV-style (the real-life ATV, some station parts or labs), you'll need those sections. 
 
-
-<img align="right" width="200" src="">
-
 ## Basic Build Guide
 
-
-<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87472176-cfc06600-c61f-11ea-8ab0-07aa4acbe410.png">
-
+<img align="right" width="500" src="https://user-images.githubusercontent.com/68129075/87473362-938e0500-c621-11ea-86d9-66eae703da17.png">
 
 ### Nose adapter
 
@@ -25,6 +20,8 @@
   * 4x ATV "Einstein" Solar Panel
   * 4x ATV "Maximin" Bottom RCS
   * ATV "Leproux" Antenna
+
+<img  width="1000" src="https://user-images.githubusercontent.com/68129075/87474128-e3b99700-c622-11ea-9faa-7fa85f314570.png">
 
 # ATV Modular Sections 
 
