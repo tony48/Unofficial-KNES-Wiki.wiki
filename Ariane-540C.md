@@ -8,8 +8,6 @@
 
 <img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87479366-a9a0c300-c62b-11ea-9193-8bd15208c59d.png">
 
-
-
 ## Basic Build Guide - Ariane 541C
 
  The 541C is actually quite an obvious concept: take the two Ariane 5 EAPs and make it four ! Then, upgrade your second stage with a dual nozzle engine, and here you go: a brand new 541C is now standing on the pad... or falling apart because you forgot to add struts, but that's none of my business. 
@@ -38,6 +36,9 @@
 
 
 ## Basic Build Guide - Ariane 543C
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87480798-5aa85d00-c62e-11ea-9ec9-39d1f726c9c9.png">
+
 ### Third Stage
 * Payload Adapter K-250 "Kyida" / Dual Payload Adapter K-375 "Kylda"
 * 3.75m Fairing
