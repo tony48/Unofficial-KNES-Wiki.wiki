@@ -1,3 +1,5 @@
+ The Automated Transfer Vehicle, or ATV, was an expendable cargo spacecraft developed by the European Space Agency used for space cargo transport in 2008–2014. The ATV design was launched to orbit five times, exclusively by the Ariane 5 which, you'll notice, is part of the Knes mod ! The five ATVs were named after important European figures in science and engineering: Jules Verne, Johannes Kepler, Edoardo Amaldi, Albert Einstein, and Georges Lemaître. Those names were re-used as parts name here. The ATV was a spaceous and advanced spacecraft, which gave birth to the Colombus ISS secton (named after the Colombus Space Station project). This spacecraft, as well as all the projects associated, are now yours !
+
 # ATV invariant parts
 
  Whathever you want to build in an ATV-style (the real-life ATV, some station parts or labs), you'll need those sections. 
