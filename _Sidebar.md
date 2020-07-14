@@ -63,7 +63,3 @@
   * [Minotaur](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Minotaur)
   * [MRK - Cargo](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Cargo-DM)
   * [ATV](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/ATV)
-    * [ATV Resuply Ship](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/ATV-Resuply-Ship)
-    * [Colombus/MTFF Nodes](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Colombus-MTFF-Nodes)
-      * [Labs](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Labs)
-      * [Nodes](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Nodes)
