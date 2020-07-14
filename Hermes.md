@@ -22,4 +22,4 @@
 
 <br />
 
-<img  width="450" src="https://user-images.githubusercontent.com/68129075/87436227-08931780-c5ed-11ea-9f94-1c49795ceff1.png">
+<img  width="600" src="https://user-images.githubusercontent.com/68129075/87436227-08931780-c5ed-11ea-9f94-1c49795ceff1.png">
