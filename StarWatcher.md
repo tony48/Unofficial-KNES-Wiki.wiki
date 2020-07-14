@@ -12,13 +12,6 @@
 
 <img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87432914-f6af7580-c5e8-11ea-961b-425eea3329a5.png">
 
-<br />
-
-<br />
-
-<br />
-
-<br />
 
 <br />
 
