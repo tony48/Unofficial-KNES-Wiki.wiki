@@ -53,7 +53,6 @@
 
  This Cargo SM is a larger version of the MRK SM, featuring a wide enough cargo bay to fit your small sats inside. However, be aware that this cargo by is unpressurized. Try not to store some living beings in there... It also comes with a convenient amount of monoprop. to feed your orbital manoeuvering engines - the ones you nearly forgot to add before leaving. The solar panels are now mounted either sides.
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87317250-0a92a300-c527-11ea-9ef1-83b346f4c891.png">
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87313439-29db0180-c522-11ea-8cee-2b8ba7fa3f8d.png">
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87313913-d9b06f00-c522-11ea-91b8-b9e737a7cc57.png">
 
