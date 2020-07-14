@@ -23,7 +23,7 @@
 * 2x KEREB-H "Dr-Strange" Radial Decoupler
 * 2x Ariane 5 "EAP" Solid Fuel Booster
   * EAP Nose Cone For Ariane 5
-    * 4x Pushotron
+    * 8x Pushotron
 
 ## Basic Build Guide - Ariane 5 ECA
 
@@ -47,7 +47,7 @@
 * 2x KEREB-H "Dr-Strange" Radial Decoupler
 * 2x Ariane 5 "EAP" Solid Fuel Booster
   * EAP Nose Cone For Ariane 5
-    * 4x Pushotron
+    * 8x Pushotron
 
  Ariane 5 is also known to be capable of dual-payload launches, thanks to the Sylda payload adapter !
 
