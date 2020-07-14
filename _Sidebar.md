@@ -57,7 +57,7 @@
   * [Multi-Role Capsule (MRK)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Multi-Role-Recovery-Capsule)
   * [IXV - SpaceRider (StarRider)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/IXV---Space-Rider-(StarRider))
   * [StarWatcher](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/StarWatcher)
-  * [Hermes]
+  * [Hermes](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Hermes)
 
 * [Resupply Vehicles](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Resupply-Vehicles)
   * [Minotaur]
