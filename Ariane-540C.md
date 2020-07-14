@@ -65,13 +65,11 @@ The 543C is arguably out of his mind, and is definitely not a reasonable concept
 
 Ariane 534C's First Stage basically consists of two Ariane 5 strapped on either sides of the second stage. It's unclear whether they would have been dropped in flight with a thrust-reduced main core, but it's KSP, so we added moar boosters.
 
-<img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87480804-5da34d80-c62e-11ea-8d9e-d4cac57744b9.png">
+<img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87480804-5da34d80-c62e-11ea-8d9e-d4cac57744b9.png">
 
 * 2x KEREB-H "Dr-Strange" Radial Decoupler
 * 2x Ariane 5 EPC
 * 2x Ariane 5 "Vulcain" Liquid Fuel Engine
-
-
 
 ### Boosters
 
@@ -81,3 +79,5 @@ Ariane 534C's First Stage basically consists of two Ariane 5 strapped on either 
 * 2x Ariane 5 "EAP" Solid Fuel Booster
   * EAP Nose Cone For Ariane 5
     * 8x Pushotron
+
+<img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87481592-f5556b80-c62f-11ea-9fff-f6a67689b4a8.png">
