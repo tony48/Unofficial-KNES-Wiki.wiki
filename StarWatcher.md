@@ -1,6 +1,6 @@
 <img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87432869-e0091e80-c5e8-11ea-8ccd-0cb87b76350b.png">
 
- The K-CEV StarWatcher is an fictional improved StarRider with an extended main body and two quite convenient wings/rudders. Its somewhat halfway between the IXV/SpaceRider and Lockheed's CEV. It will fit 6 Kerbals inside, and launch on the DLA-S rocket. Just like the StarRider, it has 3 skids to land on, a paraglider and an escape system, for obvious safety reasons.
+ The K-CEV StarWatcher is an fictional improved StarRider with an extended main body and two quite convenient wings/rudders. Its somewhat halfway between the IXV/SpaceRider and Lockheed's CEV, but mainly, it's based on NASA's X-38. It will fit 6 Kerbals inside, and launch on the DLA-S rocket. Just like the StarRider, it has 3 skids to land on, a paraglider and an escape system, for obvious safety reasons.
 
 ## Basic Build Guide
 * K-CEV "StarWatcher" Command Pod
