@@ -4,9 +4,13 @@
 
  Those Ariane 6 versions may have been less capable than Ariane 5 (or than the actual Ariane 6), so it's unclear whether they could have been used for dual-payload launches.
 
-<img align="right" width="170" src="https://user-images.githubusercontent.com/68129075/87414089-7cbcc380-c5cb-11ea-8e6d-49c71edae6b5.png">
+<img align="right" width="180" src="https://user-images.githubusercontent.com/68129075/87414089-7cbcc380-c5cb-11ea-8e6d-49c71edae6b5.png">
+
+
 
 ## Basic Build Guide - Ariane 6 PPH A
+
+ Note: don't miss-stage this one. The side boosters **WILL NOT DETACH** !
 
 ### Third Stage
 * Payload Adapter K-250 "Kyida"
@@ -16,11 +20,15 @@
   * 2x Mk-61 "Zorg" RCS Pod
 * RE-L10 "Poodle" Liquid Fuel Engine
 
+<img align="right" width="230" src="https://user-images.githubusercontent.com/68129075/87417337-4c2b5880-c5d0-11ea-8fac-0be9918525c8.png">
+
 ### Second Stage
 * Decoupler G1250
 * 1.875m Fairing
 * P80 Solid Fuel Booster
   * 2x L3S "Lilliputian" Separatron
+
+
 
 ### First Stage
 * Decoupler G1250
