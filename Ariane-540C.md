@@ -22,7 +22,7 @@
   * 2x Mk-61 "Zorg" RCS Pod
 * RE-L10 "Poodle" Liquid Fuel Engine
 
-<img align="right" width="500" src="https://user-images.githubusercontent.com/68129075/87480528-c938eb00-c62d-11ea-9d41-f5a57b77271c.png">
+<img align="right" width="400" src="https://user-images.githubusercontent.com/68129075/87480528-c938eb00-c62d-11ea-9d41-f5a57b77271c.png">
 
 ### First Stage
 * Decoupler G2500
