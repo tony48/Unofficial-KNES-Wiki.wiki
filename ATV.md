@@ -4,7 +4,7 @@
 
 ## Basic Build Guide
 
-<img align="right" width="500" src="https://user-images.githubusercontent.com/68129075/87473362-938e0500-c621-11ea-86d9-66eae703da17.png">
+<img align="right" width="400" src="https://user-images.githubusercontent.com/68129075/87473362-938e0500-c621-11ea-86d9-66eae703da17.png">
 
 ### Nose adapter
 
