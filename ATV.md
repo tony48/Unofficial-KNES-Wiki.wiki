@@ -2,8 +2,17 @@
 
  Whathever you want to build in an ATV-style (the real-life ATV, some station parts or labs), you'll need those sections. 
 
+
+<img align="right" width="200" src="">
+
 ## Basic Build Guide
+
+
+<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87472176-cfc06600-c61f-11ea-8ab0-07aa4acbe410.png">
+
+
 ### Nose adapter
+
 * Docking Port
   * K06 "Arcas" Docking Port Jr.
   * OR Active ECBM (for MRK) (cover)
