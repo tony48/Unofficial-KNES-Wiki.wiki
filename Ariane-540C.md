@@ -37,8 +37,11 @@
 
 ## Basic Build Guide - Ariane 543C
 
+The 543C is arguably out of his mind, and is definitely not a reasonable concept. It can thus be described as the perfect launcher to put on Kerbin's launch pads ! The astonishing rocket takes an Ariane 5, and methodically removes every bit of decency and sanity to make room for two addition EPC, and 4 EAPs. It's entirely plausibel that such a concept would be pitched with cross-feed fuel tanks, or on the contrary without decouplers. But here you have a guide to build a version that uses a lower thrust main core and two full power outer cores. It's unclear what would have been mounted inside this huge fairing, but it would definitely have been large, and heavy. 
+
+*Engineer note found on the back of the rocket:* Good luck with that one. Don't forget to build a bunker prior to main engine ignition.
+
 <img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87480798-5aa85d00-c62e-11ea-9ec9-39d1f726c9c9.png">
-<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87480804-5da34d80-c62e-11ea-8d9e-d4cac57744b9.png">
 
 ### Third Stage
 * Payload Adapter K-250 "Kyida" / Dual Payload Adapter K-375 "Kylda"
@@ -47,6 +50,8 @@
 * Probe Core "Cortex" Avionics System
   * 2x Mk-61 "Zorg" RCS Pod
 * HM7 "Zebulon" Liquid Fuel Engine
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87480804-5da34d80-c62e-11ea-8d9e-d4cac57744b9.png">
 
 ### Second Stage
 * Decoupler G2500
