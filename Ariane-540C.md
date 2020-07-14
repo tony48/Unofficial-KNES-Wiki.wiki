@@ -53,13 +53,13 @@ The 543C is arguably out of his mind, and is definitely not a reasonable concept
   * 2x Mk-61 "Zorg" RCS Pod
 * HM7 "Zebulon" Liquid Fuel Engine
 
-<img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87480804-5da34d80-c62e-11ea-8d9e-d4cac57744b9.png">
-
 ### Second Stage
 * Decoupler G2500
 * 3.75m Fairing
 * Ariane 5 EPC
 * Ariane 5 "Vulcain" Liquid Fuel Engine
+
+
 
 ### First Stage
 
@@ -68,6 +68,8 @@ Ariane 534C's First Stage basically consists of two Ariane 5 strapped on either 
 * 2x KEREB-H "Dr-Strange" Radial Decoupler
 * 2x Ariane 5 EPC
 * 2x Ariane 5 "Vulcain" Liquid Fuel Engine
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87480804-5da34d80-c62e-11ea-8d9e-d4cac57744b9.png">
 
 ### Boosters
 
