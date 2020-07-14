@@ -59,7 +59,7 @@
   * [StarWatcher](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/StarWatcher)
   * [Hermes](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Hermes)
 
-* [Cargo Vehicles](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Resupply-Vehicles)
+* [Cargo Vehicles](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Cargos)
   * [Minotaur](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Minotaur)
   * [MRK - Cargo](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Cargo-DM)
   * [ATV](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/ATV)
