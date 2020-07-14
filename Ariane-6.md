@@ -4,11 +4,8 @@
 
  Ariane 6 can fly with 2 or 4 strap-on boosters, to suit better the designated missions. They were a lot of very interesting designs proposed for it, which are studied on other pages, but the one depicted here was finally selected, and should fly in 2021 !
 
- For scales reasons, Knes is using P80s as side boosters, but note that the real one uses the way bigger P120 !
 
 ## Basic Build Guide
-
-
 
 ### Second Stage
 
@@ -29,9 +26,10 @@
 * Decoupler G2500
 * Ariane 5 EPC
   * 2x KEREB-H "Dr-Strange" Radial Decoupler
-  * 2x or 4x P80 Solid Fuel Booster
-    * EAP Nose Cone For Ariane 5 (A6)
-      * 2x Pushotron (2 up, 2 down)
+  * 2x or 4x P120C "Deimos" Solid Fuel Booster
+    * C7 Brand Adapter Slanted - 2.5m to 1.25m
+    * Advanced Nose Cone - Type B
+    * 4x L3S "Lilliputian" Separatron
 * RE-M3 "Mainsall" Liquid Fuel Engine (Bare)
 
 
