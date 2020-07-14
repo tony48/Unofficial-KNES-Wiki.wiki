@@ -66,4 +66,4 @@
     * [ATV Resuply Ship](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/ATV-Resuply-Ship)
     * [Colombus/MTFF Nodes](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Colombus-MTFF-Nodes)
       * [Labs](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Labs)
-      * [Node]
+      * [Nodes](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Nodes)
