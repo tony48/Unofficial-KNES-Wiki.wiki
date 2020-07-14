@@ -14,7 +14,7 @@ Ariane is a reknown European launcher family, born in the 70s and still flying t
 | Ariane 5 G/G+/GS/ES | 2x EAP     | EPC         | EPS          |             |
 | Ariane 5 ECA | 2x EAP     | EPC         | ESC          |             |
 | Ariane 62 | 2x P120     | EPC         | ESC          |             |
-| Ariane 62 | 4x P120     | EPC         | ESC          |             |
+| Ariane 64 | 4x P120     | EPC         | ESC          |             |
 
 ### Unflown
 
