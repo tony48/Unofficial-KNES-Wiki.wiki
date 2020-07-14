@@ -1,3 +1,7 @@
+Europa is the first project to make an European rocket. The first stage is derived from the British Blue Streak missile, the second stage is a Coralie French stage, and the third stage, Astris, is German.
+
+THIS CRAFT NEEDS [CRE](https://forum.kerbalspaceprogram.com/index.php?/topic/177388-19x-cre-stockalike-british-rocketry-2026042020/) TO BE BUILT.
+
 ## Basic Build Guide
 <img align="right" width="150" src="https://user-images.githubusercontent.com/35108858/87447782-fa330480-c5c8-11ea-8faf-82713188b69e.png">
 
