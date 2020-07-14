@@ -1,0 +1,25 @@
+<img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87435096-9110b880-c5eb-11ea-8713-50035d6f01fd.png">
+
+ Hermes once was the flagship project of ESA, Ariane and the whole European aeronautic industry. This small-scale space shuttle would have allowed Europe to launch humans to space, and to reuse an orbital vehicle. It would also have been fitted with a service module and a very useful manipulating arm. Hermes was the reason Ariane 5 was human-rated, and helped in the selection of the final design. Sadly, Hermes ended up canceled for many political and financial reasons. However, because we are talking of KSP, you can fly it as much as you'd like !
+
+ Knes comes with two decals for the Hermes Space Shuttle: Mk1 and Mk2. It's just a visual feature.
+
+## Basic Build Guide
+* Hermes Space Shuttle
+  * Hermes Ailerons L, R and C (Left, Right and Center)
+  * Hermes Rudders L and R
+  * 3x LH-35 Hermes Landing Gear
+  * 2x Aribrake For Hermes Space Shuttle
+* Hermes HRM
+  * 2x Mk-91 "Calliosto" Monoprop Engine
+* Hera Grapple Robotic Arm
+* ECBM (for MRK)
+
+<img align="right" width="400" src="https://user-images.githubusercontent.com/68129075/87436192-ffa24600-c5ec-11ea-9efe-73a38b6fd161.png">
+
+
+<br />
+
+<br />
+
+<img  width="450" src="https://user-images.githubusercontent.com/68129075/87436227-08931780-c5ed-11ea-9f94-1c49795ceff1.png">
