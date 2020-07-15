@@ -8,7 +8,7 @@
 | Vega C         | P120C           | P80               | Hammer       | Avroom        |
 | Vega E         | P120C           | P80               | M10 (Skipper - Toutatis)|          |
 
-<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87567885-17e59400-c6c5-11ea-9662-92906a906322.png">
+<img align="right" width="110" src="https://user-images.githubusercontent.com/68129075/87567885-17e59400-c6c5-11ea-9662-92906a906322.png">
 
 > **Note that some of the stages have reduced thrust. Especially you may want to lower the Skippers to around 50%, and most P80s are down to around 80%.**
 
@@ -33,7 +33,7 @@
 * 1.875m Fairing
 * P80 Solid Fuel Booster (reduced thrust - 80%)
 
-<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87566510-6d20a600-c6c3-11ea-893a-88f69e59e40f.png">
+<img align="right" width="110" src="https://user-images.githubusercontent.com/68129075/87566510-6d20a600-c6c3-11ea-893a-88f69e59e40f.png">
 
 
 ## Basic Build Guide - Vega 
@@ -95,7 +95,7 @@
 
 ## Basic Build Guide - Vega E
 
-<img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87567889-187e2a80-c6c5-11ea-8d07-2acc52be5b42.png">
+<img align="right" width="110" src="https://user-images.githubusercontent.com/68129075/87567889-187e2a80-c6c5-11ea-8d07-2acc52be5b42.png">
 
  Vega C (for Vega *Evolution*) is based on Vega C, with the last two stages replaced by a more efficient cryogenic upper stage, the M10. It's still very far from flying but it would probably be way more capable than Vega C. However, the following guide will allow you to fly it very soon and to verify this improved efficiency. 
  In this KSP version of Vega E, the M10 upper stage engine uses the RE-I5 "Skipper" engine, which is powerful. The Skipper is actually powerful enough to atomize your payload, so PLEASE reduce its thurst, or be very careful at ignition. Knes Inc. will pay no waranty fee in case of "pricey payload vaporization.
