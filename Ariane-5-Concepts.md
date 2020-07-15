@@ -5,13 +5,12 @@
 
 | Ariane 5 Variant| Boosters        | First Stage     | Second Stage | Third Stage |
 | --------------- | --------------- | -----------     | ------------ | ----------- |
-| C               |                 | EPC - 4x Vulcain| HM60 - Large Cryogenic Upper Stage    | ESC         |
-| Ariane 50      | N/A             | 70%                       |
-| Ariane 52P     | 2x PAP          | 70%                       |
-| Ariane 52L     | 2x PAL          | 70%                       |
-| Ariane 54P     | 4x PAP          | 90%                       |
-| Ariane 54L     | 4x PAL          | 100%                      |
-| Ariane 54LP    | 2x PAP + 2x PAL | 100%                      | 
+| C               |                 | EPC - 4x Vulcain| HM60 - Behaviour | ESC         |
+| Ariane 50       |                 | L220N                       | HM60 - H45|
+| Ariane 52P      | 2x PAP          | L220N                        | HM60 - H45 |
+| Ariane 52L      | 2x PAL          | L220N                        | HM60 - H45|
+| Ariane 54P      | 4x PAP          | L220N                        | HM60 - H45|
+| Ariane 54L      | 4x PAL          | L220N                       | HM60 - H45|
+| Ariane 54LP     | 2x PAP + 2x PAL | L220N                       | HM60 - H45|
 | 541C            | 4x EAP          | EPC             | Enhanced ESC |             |
 | 543C            | 4x EAP          | 2x EPC          | EPC          | Enhanced ESC|
-
