@@ -15,7 +15,7 @@
 > If you're not familiar with the Vega rocket family, you know that Vega Light is a proposed concept, still unflown and currently not in developpment and that Vega C and Vega E should fly in the coming years. If you were not familiar with the Vega rocket family... now you are !
 
 ## Basic Build Guide - Vega Light
- Vega Light is a Vega concept where you remove the first stage of a Vega C or a Vega E. It would be targeted at replenishing satellite constellations
+ Vega Light is a Vega concept where you remove the first stage of a Vega C or a Vega E. It would be targeted at replenishing satellite constellations. The Vega Light represented here is based on the Vega E upper stages, but you can refer to the Vega C build guide to design your own Vega Light "C". It's still unclear whether Vega Light will fly anytime soon, but it would definitely be a nice addition to a satellite constellation deployment and maintenance program ! 
 
 ### Second Stage
 * Payload Adapter K-125 "Kylda"
