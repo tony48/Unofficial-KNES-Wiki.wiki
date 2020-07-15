@@ -35,7 +35,7 @@
 
 * [DLA](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/DLA)
   * [DLA-P & DLA-S](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/DLA-P-&-DLA-S)
-  * [ESL & ESLM](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/ESLM)
+  * [ESL & ESLM](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/ESL-&-ESLM)
 
 * [Diogene](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diogene)
 
