@@ -8,7 +8,7 @@
 | Vega C         | P120C           | P80               | Hammer       | Avroom        |
 | Vega E         | P120C           | P80               | M10 (Skipper - Toutatis)|          |
 
-<img align="right" width="110" src="https://user-images.githubusercontent.com/68129075/87564171-5fb5ec80-c6c0-11ea-944b-4018696b8045.png">
+<img align="right" width="130" src="https://user-images.githubusercontent.com/68129075/87564171-5fb5ec80-c6c0-11ea-944b-4018696b8045.png">
 
 > **Note that some of the stages have reduced thrust. Especially you may want to lower the Skippers to around 50%, and most P80s are down to 80%.**
 
