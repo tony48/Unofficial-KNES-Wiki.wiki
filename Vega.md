@@ -24,6 +24,7 @@
 * 1.875m Fairing
 * Probe Core "Minus" Avionics System
 * L33 "Toutatis" Fuel Tank
+  * 2x Mk-61 "Zorg" RCS Pod
 * RE-I5 "Skipper" Liquid Fuel Engine (bare) (reduced thrust - 50%)
 
 ### First Stage
@@ -61,6 +62,7 @@
   * 6x L3S "Lilliputian" Separatron
 * P80 Solid Fuel Booster (reduced thrust - 80%)
 
+
 ## Basic Build Guide - Vega C
 
 <img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87565920-94c33e80-c6c2-11ea-8692-f8b46ba78ebc.png">
@@ -82,13 +84,14 @@
 
 ### Second Stage
 * Decoupler G1250
-* P40 "Vespa" Booster
+* 1.875m Fairing
+* P80 Solid Fuel Booster (reduced thrust - 85%)
 
 ### First Stage
-* Decoupler G1250
-* 1.875m Fairing
+* Decoupler G1875
+* 2.5m Fairing
   * 6x L3S "Lilliputian" Separatron
-* P80 Solid Fuel Booster
+* P120C "Deimos" Solid Fuel Booster
 
 ## Basic Build Guide - Vega E
 
@@ -97,24 +100,21 @@
  Vega C (for Vega *Evolution*) is based on Vega C, with the last two stages replaced by a more efficient cryogenic upper stage, the M10. It's still very far from flying but it would probably be way more capable than Vega C. However, the following guide will allow you to fly it very soon and to verify this improved efficiency. 
  In this KSP version of Vega E, the M10 upper stage engine uses the RE-I5 "Skipper" engine, which is powerful. The Skipper is actually powerful enough to atomize your payload, so PLEASE reduce its thurst, or be very careful at ignition. Knes Inc. will pay no waranty fee in case of "pricey payload vaporization.
 
-### Fourth Stage
-* Payload Adapter K-125 "Kylda"
-* 1.25m Fairing
-* S3 "Avroom" Avionics
-  * 2x Mk-61 "Zorg" RCS Pod
-* 48-7S "Spark" Liquid Fuel Engine
-
 ### Third Stage
-* Decoupler G0625
-* 1.25m Fairing
-* RT-10 "Hammer" Solid Fuel Booster
+* Payload Adapter K-125 "Kylda"
+* 1.875m Fairing
+* Probe Core "Minus" Avionics System
+* L33 "Toutatis" Fuel Tank
+  * 2x Mk-61 "Zorg" RCS Pod
+* RE-I5 "Skipper" Liquid Fuel Engine (bare) (reduced thrust - 50%)
 
 ### Second Stage
 * Decoupler G1250
-* P40 "Vespa" Booster
+* 1.875m Fairing
+* P80 Solid Fuel Booster (reduced thrust - 85%)
 
 ### First Stage
-* Decoupler G1250
-* 1.875m Fairing
+* Decoupler G1875
+* 2.5m Fairing
   * 6x L3S "Lilliputian" Separatron
-* P80 Solid Fuel Booster
+* P120C "Deimos" Solid Fuel Booster
