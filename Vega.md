@@ -8,7 +8,7 @@
 | Vega C         | P120C           | P80               | Hammer       | Avroom        |
 | Vega E         | P120C           | P80               | M10 (Skipper - Toutatis)|          |
 
-<img align="right" width="130" src="https://user-images.githubusercontent.com/68129075/87567885-17e59400-c6c5-11ea-9662-92906a906322.png">
+<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87567885-17e59400-c6c5-11ea-9662-92906a906322.png">
 
 > **Note that some of the stages have reduced thrust. Especially you may want to lower the Skippers to around 50%, and most P80s are down to around 80%.**
 
@@ -33,7 +33,7 @@
 * 1.875m Fairing
 * P80 Solid Fuel Booster (reduced thrust - 80%)
 
-<img align="right" width="110" src="https://user-images.githubusercontent.com/68129075/87566510-6d20a600-c6c3-11ea-893a-88f69e59e40f.png">
+<img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87566510-6d20a600-c6c3-11ea-893a-88f69e59e40f.png">
 
 
 ## Basic Build Guide - Vega 
@@ -60,7 +60,7 @@
 * Decoupler G1250
 * 1.875m Fairing
   * 6x L3S "Lilliputian" Separatron
-* P80 Solid Fuel Booster (reduced thrust - 80%)
+* P80 Solid Fuel Booster
 
 
 ## Basic Build Guide - Vega C
