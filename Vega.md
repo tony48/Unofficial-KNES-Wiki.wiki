@@ -29,11 +29,9 @@
 * 1.875m Fairing
 * P80 Solid Fuel Booster (reduced thrust - 80%)
 
-
+<img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87564173-60e71980-c6c0-11ea-87c0-fd8aa0d79528.png">
 
 ## Basic Build Guide - Vega 
-
-<img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87564173-60e71980-c6c0-11ea-87c0-fd8aa0d79528.png">
 
  Vega is a nearily-retired rocket, co-designed by the Italian Space Agancy and ESA and operated by Arianespace. It's particularly known to leave its launch pad in an apparent hurry, but no one knows why it so badly wants to leave Earth. 
 
