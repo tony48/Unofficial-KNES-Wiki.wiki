@@ -24,12 +24,14 @@
 * L33 "Toutatis" Fuel Tank
 * RE-I5 "Skipper" Liquid Fuel Engine (bare) (reduced thrust - 50%)
 
+<img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87564173-60e71980-c6c0-11ea-87c0-fd8aa0d79528.png">
+
 ### First Stage
 * Decoupler G1250
 * 1.875m Fairing
 * P80 Solid Fuel Booster (reduced thrust - 80%)
 
-<img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87564173-60e71980-c6c0-11ea-87c0-fd8aa0d79528.png">
+
 
 ## Basic Build Guide - Vega 
 
