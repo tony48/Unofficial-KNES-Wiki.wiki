@@ -31,7 +31,7 @@
     * [Ariane 6 PPH](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-6-PPH)
 
 * [Vega & ESL]()
-  * [Vega & Vega C]()
+  * [Vega Variants]()
   * [ESL]()
 
 * [DLA](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/DLA)
