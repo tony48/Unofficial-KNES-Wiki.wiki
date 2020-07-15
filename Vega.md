@@ -32,7 +32,7 @@
 * 1.875m Fairing
 * P80 Solid Fuel Booster (reduced thrust - 80%)
 
-<img align="right" width="105" src="https://user-images.githubusercontent.com/68129075/87564173-60e71980-c6c0-11ea-87c0-fd8aa0d79528.png">
+<img align="right" width="105" src="https://user-images.githubusercontent.com/68129075/87566510-6d20a600-c6c3-11ea-893a-88f69e59e40f.png">
 
 
 ## Basic Build Guide - Vega 
