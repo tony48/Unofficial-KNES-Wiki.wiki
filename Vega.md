@@ -10,7 +10,7 @@
 
 <img align="right" width="130" src="https://user-images.githubusercontent.com/68129075/87567885-17e59400-c6c5-11ea-9662-92906a906322.png">
 
-> **Note that some of the stages have reduced thrust. Especially you may want to lower the Skippers to around 50%, and most P80s are down to 80%.**
+> **Note that some of the stages have reduced thrust. Especially you may want to lower the Skippers to around 50%, and most P80s are down to around 80%.**
 
 > If you're not familiar with the Vega rocket family, you know that Vega Light is a proposed concept, still unflown and currently not in developpment and that Vega C and Vega E should fly in the coming years. If you were not familiar with the Vega rocket family... now you are !
 
