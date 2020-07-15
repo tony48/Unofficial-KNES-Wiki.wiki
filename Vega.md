@@ -5,17 +5,17 @@
 | -------------- | --------------- | -----------       | ------------ | ------------  |
 | Vega Light     | P80             | Skipper - Toutatis|              |               |
 | Vega           | P80             | P40               | Hammer       | Avroom        |
-| Vega-C         | P120C           | P80               | Hammer       | Avroom        |
-| Vega-E         | P120C           | P80               | Skipper - Toutatis|          |
+| Vega C         | P120C           | P80               | Hammer       | Avroom        |
+| Vega E         | P120C           | P80               | Skipper - Toutatis|          |
 
 <img align="right" width="90" src="https://user-images.githubusercontent.com/68129075/87564171-5fb5ec80-c6c0-11ea-944b-4018696b8045.png">
 
 > **Note that some of the stages have reduced thrust. Especially you may want to lower the Skippers to around 50%, and all P80s are down to 80%.**
 
-> If you're not familiar with the Vega rocket family, you know that Vega Light is a proposed concept, still unflown and currently not in developpment and that Vega-C and Vega-E should fly in the coming years. If you were not familiar with the Vega rocket family... now you are !
+> If you're not familiar with the Vega rocket family, you know that Vega Light is a proposed concept, still unflown and currently not in developpment and that Vega C and Vega E should fly in the coming years. If you were not familiar with the Vega rocket family... now you are !
 
 ## Basic Build Guide - Vega Light
- Vega Light is a Vega concept where you remove the first stage of a Vega-C or a Vega-E. It would be targeted at replenishing satellite constellations
+ Vega Light is a Vega concept where you remove the first stage of a Vega C or a Vega E. It would be targeted at replenishing satellite constellations
 
 ### Second Stage
 * Payload Adapter K-125 "Kylda"
@@ -34,6 +34,35 @@
 ## Basic Build Guide - Vega 
 
  Vega is a nearily-retired rocket, co-designed by the Italian Space Agancy and ESA and operated by Arianespace. It's particularly known to leave its launch pad in an apparent hurry, but no one knows why it so badly wants to leave Earth. 
+
+### Fourth Stage
+* Payload Adapter K-125 "Kylda"
+* 1.25m Fairing
+* S3 "Avroom" Avionics
+  * 2x Mk-61 "Zorg" RCS Pod
+* 48-7S "Spark" Liquid Fuel Engine
+
+### Third Stage
+* Decoupler G0625
+* 1.25m Fairing
+* RT-10 "Hammer" Solid Fuel Booster
+
+### Second Stage
+* Decoupler G1250
+* P40 "Vespa" Booster
+
+### First Stage
+* Decoupler G1250
+* 1.875m Fairing
+  * 6x L3S "Lilliputian" Separatron
+* P80 Solid Fuel Booster (reduced thrust - 80%)
+
+## Basic Build Guide - Vega C
+
+<img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87565920-94c33e80-c6c2-11ea-8692-f8b46ba78ebc.png">
+
+ Vega C (for Vega *Consolidated*) is the next generation of the Vega rocket. Basically, it adds an Ariane 6 side booster (a P120C, derived from the original P80 Vega first stage) under a Vega without its P40 second stage. If the last sentence was too complex, here's what you need to know: Vega C is a Vega rocket on steroids. The goal of that variant is basically to increase significantly Vega's capabilities at basically the same price. By using Ariane 6 components and previous Vega stages, it limits the development costs.
+ Vega C first flight is scheduled for 2021, and it should then totally replace the original Vega.
 
 ### Fourth Stage
 * Payload Adapter K-125 "Kylda"
