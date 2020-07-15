@@ -19,6 +19,8 @@
 * 1.25m Fairing
 * RT-5 "Flea" Solid Fuel Booster
 
+<img align="right" width="120" src="https://user-images.githubusercontent.com/68129075/87347407-7985f100-c553-11ea-9c9b-aa058df1913c.png">
+
 ### Second Stage
 * Decoupler G1250
 * 1.875m Fairing
@@ -28,9 +30,6 @@
 ### First Stage
 * Decoupler G1875
 * P80 Solid Fuel Booster
-
-
-<img align="right" width="120" src="https://user-images.githubusercontent.com/68129075/87347407-7985f100-c553-11ea-9c9b-aa058df1913c.png">
 
 ## Basic Build Guide - ESLM
 
