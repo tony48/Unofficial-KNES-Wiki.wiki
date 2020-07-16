@@ -41,7 +41,7 @@
 
 The 543C is arguably out of his mind, and is definitely not a reasonable concept. It can thus be described as the perfect launcher to put on Kerbin's launch pads ! This astonishing rocket takes an Ariane 5, and methodically removes every bit of decency and sanity to make room for two addition EPC, and 4 EAPs. It's entirely plausible that such a concept would be pitched with cross-feed fuel tanks, or on the contrary without decouplers. But here you have a guide to build a version that uses a lower thrust main core and two full power outer cores. It's unclear what would have been mounted inside this huge fairing, but it would definitely have been large, and heavy. 
 
-*Engineer note found on the back of the rocket: *Good luck with that one. And don't forget to build a bunker prior to main engine ignition.*
+*Engineer note found on the back of the rocket: *Good luck with that one. And don't forget to build a bunker prior to main engines ignition.*
 
 
 
