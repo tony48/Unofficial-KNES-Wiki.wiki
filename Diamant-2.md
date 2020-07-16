@@ -7,13 +7,13 @@ Diamant 2 is an improved version of Diamant A/B, with a solid first stage, and c
 
 ### Third Stage
 * AGI-D "Loop" Decoupler
-* KEREB-D "Assiduous" fairing
+* KEREB-D "Assiduous" Fairing
 * KEREB-D "Baby" Fuel Tank
 * KEREB-D "Olaf" Cryogenic Engine
 
 ### Second Stage
 * KEREB-D "Fomenter" Decoupler
-* KEREB-D "Administrator" avionics
+* KEREB-D "Administrator" Avionics
 * KEREB-D "TinyBoi" Fuel Tank
 * H2 "Crinkle" Cryogenic Engine (Bare variant)
 
