@@ -1,5 +1,5 @@
 
-> Ariane 540C has two variants: the 541C and the 543C. Both uses the well-known Ariane 5 parts wth dark purposes. Actually, they are the brainchild of Ariane 5 and of Kerbal's most reknwown motto: *"MOAR BOOSTERS"*. And while Ariane 541C is almost sane, 543C has absolutely lost it. See by yourself...
+> Ariane 540C has two variants: the 541C and the 543C. Both uses the well-known Ariane 5 parts with dark purposes and few conscience. Actually, they are the brainchild of Ariane 5 and of Kerbal's most reknwown motto: *"MOAR BOOSTERS"*. And while Ariane 541C is almost sane, 543C has absolutely lost it. See by yourself...
 
 | Ariane 540C Variant | Boosters        | First Stage | Second Stage | Third Stage |
 | --------------      | --------------- | ----------- | ------------ | ----------- |
