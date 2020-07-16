@@ -1,8 +1,8 @@
 <img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87410133-33b64080-c5c6-11ea-82de-39ae155fac4a.png">
 
- Ariane 6 is Europe's upcoming heavy launcher, due to replace the well-known Ariane 5 ! This last entry in the Ariane family inherited a lot from Ariane 5, but is designed to cut on coast, and to be more versatile. Like Ariane 5, A6 should shine by its dual-payload launches to GEO.
+>  Ariane 6 is Europe's upcoming heavy launcher, due to replace the well-known Ariane 5 ! This last entry in the Ariane family inherited a lot from Ariane 5, but is designed to cut on cost, and to be more versatile. Like Ariane 5, A6 should shine by its dual-payload launches to GEO.
 
- Ariane 6 can fly with 2 or 4 strap-on boosters, to suit better the designated missions. They were a lot of very interesting designs proposed for it, which are studied on other pages, but the one depicted here was finally selected, and should fly in 2021 !
+>  Ariane 6 can fly with 2 or 4 strap-on boosters, to suit better the designated missions. They were a lot of very interesting designs proposed for it, which are studied on other pages, but the one depicted here was finally selected, and should fly in 2021 !
 
 
 ## Basic Build Guide
