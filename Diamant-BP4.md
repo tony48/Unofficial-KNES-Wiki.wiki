@@ -1,5 +1,6 @@
 <img align="right" width="150" src="https://user-images.githubusercontent.com/35108858/87234845-00e03280-c3a3-11ea-8ac3-9df01336b37d.png">
-Diamant BP4 is an improved Diamant B with the shorter but wider booster as second stage stage. The third stage fits inside the second stage fairing. The BP4 launched only 3 times, out of Kourou, French Guiana, and all 3 launches were successful !
+
+> Diamant BP4 is an improved Diamant B with the shorter but wider booster as second stage stage. The third stage fits inside the second stage fairing. The BP4 launched only 3 times, out of Kourou, French Guiana, and all 3 launches were successful !
 
 ## Basic Build Guide
 
