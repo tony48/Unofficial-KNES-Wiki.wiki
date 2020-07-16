@@ -1,6 +1,6 @@
- The MRRC (MRK) is a british capsule concept studied as a cost-efficient Hermes substitute. It would have launched on top of an Ariane 44L (you can also put it on an Ariane 1 for sub-orbital flights), and could have been used as a lifeboat for space stations, in particular for the European Colombus station or the French Solaris.
+>  The MRRC (MRK) is a british capsule concept studied as a cost-efficient Hermes substitute. It would have launched on top of an Ariane 44L (you can also put it on an Ariane 1 for sub-orbital flights), and could have been used as a lifeboat for space stations, in particular for the European Colombus station or the French Solaris.
 
- In this mod, the MRK also comes with an Extended and a Cargo service module, in addition to a resuply uncrewed capsule. The following variants are mainly invented and will thus be named as in the mod itself: the MRK derivates.
+>  In this mod, the MRK also comes with an Extended and a Cargo service module, in addition to a resuply uncrewed capsule. The following variants are mainly invented and will thus be named as in the mod itself: the MRK derivates.
 
 
 # Descent Modules (DM)
