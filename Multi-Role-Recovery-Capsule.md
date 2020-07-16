@@ -5,18 +5,18 @@
 
 # Descent Modules (DM)
 
+ The Descent Modules are the main interest of crewed capsule. According to the engineers, you can safely store a Kerbal into them while launching to space, and they may even survive a roasty re-entry !
+
 <img align="right" width="185" src="https://user-images.githubusercontent.com/68129075/87251939-9d700680-c46f-11ea-8c96-1d78bc046251.png">
 <img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87252153-2dfb1680-c471-11ea-89a7-7c5236a7d79f.png">
 
 ## MRK DM
 
- Here's the MRK Descent Module, or MRK DM. This capsule plays a modest host to a crew of 4 and features a set of integrated RCS thrusters for orbit maneuvers. It's apparently designed to be reusable. At launch, a quite convenient Launch Espace Tower covers the RCS pods and the docking Port. There's usually a heatshield bolted under the capsule.
+ Here's the MRK Descent Module, or MRK DM. This capsule plays a modest host to a crew of 4 and features a set of integrated RCS thrusters for orbit maneuvers. It's apparently designed to be reusable. At liftoff, a quite convenient Launch Espace Tower covers the RCS pods and the docking port. There's usually a heatshield bolted under the capsule.
 
 ## Recovery DM
 
-
  The Recovery variant of the MRK DM adds an additional two seats for crew members. It's designed to be a more capable life-boat, but it's a bit narrow inside. Watch your head !
-
 
 
 ## Build Guide
@@ -32,7 +32,6 @@
 # Service Modules
 
  The Service Modules are fitted with everything that your capsule ever wanted: propulsion systems, cargo space, extra supplies, power unit, communication hardware... The MRK comes with 3 different SMs, each having a particular purpose.
-
 
 <img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87312444-de742380-c520-11ea-8d66-bc32e01d35cf.png">
 <img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87312720-39a61600-c521-11ea-9b0d-d634f18fc6de.png">
@@ -50,8 +49,7 @@
 
 ## Cargo SM
 
-
- This Cargo SM is a larger version of the MRK SM, featuring a wide enough cargo bay to fit your small sats inside. However, be aware that this cargo by is unpressurized. Try not to store some living beings in there... It also comes with a convenient amount of monoprop. to feed your orbital manoeuvering engines - the ones you nearly forgot to add before leaving. The solar panels are now mounted either sides.
+ This Cargo SM is a larger version of the MRK SM, featuring a wide enough cargo bay to fit your small sats inside. However, be aware that this cargo bay is unpressurized. Try not to store some living beings in there... It also comes with a convenient amount of monoprop. to feed your orbital maneuvering engines - the ones you nearly forgot to add before leaving. The solar panels are now mounted either sides.
 
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87313439-29db0180-c522-11ea-8cee-2b8ba7fa3f8d.png">
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87313913-d9b06f00-c522-11ea-91b8-b9e737a7cc57.png">
@@ -81,4 +79,4 @@
 
 * The DMs and SMs are usually combined this way: Recovery DM with Rescue SM, Classic DM with Extended SM and Classic DM with Cargo SM.
 
-* Obviously, feel free to recombine them as you want. They will obviously be no compatibility problems at all.
+* Obviously, feel free to recombine them as you want. There will hopefully be no compatibility problems.
