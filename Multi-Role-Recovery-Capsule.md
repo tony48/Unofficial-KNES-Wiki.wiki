@@ -10,7 +10,7 @@
 
 ## MRK DM
 
- Here's the MRK Descent Module, or MRK DM. This capsule plays a modest host to a crew of 4 and features a set of integrated RCS thrusters for "on orbit" manoeuvers. It's apparently designed to be reusable. At launch, a quite convenient Launch Espace Tower covers the RCS pods and the docking Port. There's usually a heatshield bolted under the capsule.
+ Here's the MRK Descent Module, or MRK DM. This capsule plays a modest host to a crew of 4 and features a set of integrated RCS thrusters for orbit maneuvers. It's apparently designed to be reusable. At launch, a quite convenient Launch Espace Tower covers the RCS pods and the docking Port. There's usually a heatshield bolted under the capsule.
 
 ## Recovery DM
 
