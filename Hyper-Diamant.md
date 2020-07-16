@@ -1,7 +1,7 @@
 <img align="right" width="300" src="https://user-images.githubusercontent.com/68129075/87246227-4d337d00-c44c-11ea-83b4-aa6d2dd3ef76.png
 ">
 
-The Hyper Diamant takes from the Diamant BP4, the Diamant 2 and the Super Diamant. It's a more powerful, all-solid rocket with quite a unique style.
+> The Hyper Diamant takes from the Diamant BP4, the Diamant 2 and the Super Diamant. It's a more powerful, all-solid rocket with quite a unique style.
 
 ## Basic Build Guide
 
