@@ -1,9 +1,9 @@
 <img align="right" width="250" src="https://user-images.githubusercontent.com/35108858/87247213-5b6ba400-c420-11ea-963e-52aea08164f0.png
 ">
 
-An interesting launcher, standing somewhere between the Diamant and the British Black Arrow. 
+> An interesting launcher, standing somewhere between the Diamant and the British Black Arrow. 
 
-THIS CRAFT NEEDS [CRE](https://forum.kerbalspaceprogram.com/index.php?/topic/177388-19x-cre-stockalike-british-rocketry-2026042020/) TO BE BUILT.
+**Warning THIS CRAFT NEEDS [CRE](https://forum.kerbalspaceprogram.com/index.php?/topic/177388-19x-cre-stockalike-british-rocketry-2026042020/) TO BE BUILT.**
 A 100% Knes version (but with a french second stage) is available at the bottom of the page.
 
 # Basic Build Guide
