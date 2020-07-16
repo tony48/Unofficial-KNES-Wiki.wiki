@@ -1,11 +1,8 @@
- Ariane 6 PPH was a proposed version for the next Ariane rocket, using only solid fuel on the lower stages and more efficient cryogenic engines as an upper stage. 3 versions were studied (Ariane 6 PPH A, B and C), using different configuration for the first two stages. PPH A and B are quite similar, using the same engines but differently arranged. PPH C is widely different, using a way bigger main booster and many side-boosters.
+>  Ariane 6 PPH was a proposed version for the next Ariane rocket, using only solid fuel on the lower stages and more efficient cryogenic engines as an upper stage. 3 versions were studied (Ariane 6 PPH A, B and C), using different configurations for the first two stages. PPH A and B are quite similar, using the same engines but differently arranged. PPH C is widely different, using a way bigger main booster and a lot side-boosters.
 
-
-
- Those Ariane 6 versions may have been less capable than Ariane 5 (or than the actual Ariane 6), so it's unclear whether they could have been used for dual-payload launches.
+>  Those Ariane 6 versions may have been less capable than Ariane 5 (or than the actual Ariane 6), so it's unclear whether they could have been used for dual-payload launches.
 
 <img align="right" width="180" src="https://user-images.githubusercontent.com/68129075/87414089-7cbcc380-c5cb-11ea-8e6d-49c71edae6b5.png">
-
 
 
 ## Basic Build Guide - Ariane 6 PPH A
