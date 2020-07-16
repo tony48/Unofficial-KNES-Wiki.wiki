@@ -1,6 +1,6 @@
 <img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87350022-8b699300-c557-11ea-9981-052ac05790c1.png">
 
- Ariane 5C is an early Ariane 5 concept, using no EAP but 4 main engines. It's quite an impressive launcher !
+>  Ariane 5C is an early Ariane 5 concept, using no EAP but 4 main engines. It's quite an impressive launcher, which you might compare to Blue Origin's New Glenn !
 
 ## Basic Build Guide
 
