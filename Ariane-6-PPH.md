@@ -70,7 +70,7 @@
 
 <img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87416749-70d30080-c5cf-11ea-943e-f098fa92ad7b.png">
 
- Ariane 6 PPH C is an heavier version of the PPH, with larger tanks and boosters. Alos, the first stage cluser was replaced by a unique, large solid fuel booster. Oh, and yes, someone added 6 side boosters. But don't worry: they will detach soon !
+ Ariane 6 PPH C is an heavier version of the PPH, with larger tanks and boosters. Also, the first stage cluster was replaced by a unique, large solid fuel booster. Oh, and yes, someone added 6 side boosters. But don't worry: they will detach soon !
 
  Here you can see that it's carrying an ATV resuply cargo. Thus you have an idead of the capabilities of that impressive rocket.
 
