@@ -1,4 +1,4 @@
-> ### When probes aren't efficient enough, when robots are not up to the task, when guinea-pigs are definitely not focused on the mission, there is one last alternative: Kerbals ! And to send thos little green guys into space, a simple chair may not be enough. Hence the *crewed spacecrafts*, a pricey, dangerous, heavy and complex way to carry your crew to the distant skies of uncharted world. Knes provides a bunch of new ways to kill your Kerbals on duty, from Space Shuttles to tin-cans !
+> ### When probes aren't efficient enough, when robots are not up to the task, when guinea-pigs are definitely not focused on the mission, there is one last alternative: Kerbals ! And to send those little green guys into space, a simple chair may not be enough. Hence the *crewed spacecrafts*, a pricey, dangerous, heavy and complex way to carry your crew to the distant skies of uncharted worlds. Knes provides a bunch of new ways to kill your Kerbals on duty, from Space Shuttles to tin-cans !
  *Side Note: do not forget their lunch-boxes*
 
 ![](https://user-images.githubusercontent.com/68129075/87577010-83822e00-c6d2-11ea-93ed-255a19e8867e.jpg)
