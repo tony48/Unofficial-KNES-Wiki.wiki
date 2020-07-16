@@ -1,7 +1,7 @@
 <img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87246276-ac918d00-c44c-11ea-907a-210d61aab8ca.png
 ">
 
-The Advanced Diamant replaces the Hyper Diamant's solid fuel first stage wth a liquid fuel one.
+The Advanced Diamant replaces the Hyper Diamant's solid fuel first stage with a liquid fueled one.
 
 ## Basic Build Guide
 
