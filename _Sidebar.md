@@ -33,7 +33,7 @@
 
 * [Vega](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Vega)
 
-* [DLA](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/DLA)
+* [DLA & ESL](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/DLA-&-ESL)
   * [DLA-P & DLA-S](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/DLA-P-&-DLA-S)
   * [ESL & ESLM](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/ESL-&-ESLM)
 
