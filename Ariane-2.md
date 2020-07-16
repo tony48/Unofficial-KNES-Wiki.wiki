@@ -1,6 +1,6 @@
 <img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87247011-5541eb80-c451-11ea-98c1-2547205247e6.png">
 
-Ariane 2 is heavily based on Ariane 1, with an extended H10 upper stage. Surprisingly enough, Ariane 2 first flew two years after Ariane 3...
+> Ariane 2 is heavily based on Ariane 1, with an extended H10 upper stage. Surprisingly enough, Ariane 2 first flew two years after Ariane 3... But some would argue that Arane 3 is definitely an Ariane 2 varaint, so who cares ?
 
 ## Basic Build Guide
 
