@@ -33,7 +33,7 @@
 
 ## Basic Build Guide - ESLM
 
- The ESLM is the larger DLA rocket, even if its not *really* a DLA. The first two solid stages are similar to the DLA-S's, but the upper stage is way larger and carries cryogenic fuel, and a very efficient engine. It's actually hald way between a DLA-S and an Ariane 6 (conceptually at least). To sum up: it's mighty, and it's strange. You can see it as the European Ares-IX !
+ The ESLM is the largest DLA rocket, even if its not *really* a DLA. The first two solid stages are similar to the DLA-S's, but the upper stage is way larger and carries cryogenic fuel, and a very efficient engine. It's actually half way between a DLA-S and an Ariane 6 (conceptually at least). To sum up: it's mighty, and it's strange. You can see it as the European Ares-IX !
 
 ### Third Stage
 * Payload Adapter K-125 "Kylda"
