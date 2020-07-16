@@ -1,6 +1,6 @@
 <img align="right" width="150" src="https://user-images.githubusercontent.com/68129075/87327321-38321900-c534-11ea-88c2-b09ad616bee0.png">
 
- The Super Vulcain B (Super Heracles) is an heavier version of the Super Vulcain (or Bacchus). The 4 Carmen first stage tanks, arranged in cluster,  were extended to give an extra push and there is basically a Vulcain C on top of that. You'll find no more powerful Vulcain out there !
+>  The Super Vulcain B (Super Heracles) is an heavier version of the Super Vulcain (or Bacchus). The 4 Carmen first stage tanks, arranged in cluster,  were extended to give an extra push and there is basically a Vulcain C on top of that. You'll find no more powerful Vulcain out there !
 
 ## Basic Build Guide
 
