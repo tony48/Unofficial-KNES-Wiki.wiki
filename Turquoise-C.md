@@ -1,6 +1,6 @@
 <img align="right" width="450" src="https://user-images.githubusercontent.com/68129075/87249967-6a734600-c462-11ea-94fd-40a0bd26f528.png">
 
-The Turquoise C is an heavier version of the Turquoise launcher, adding four side boosters to the first stage. Those side boosters actually are the same as the first and second stage. The fairing is also extended.
+> The Turquoise C is an heavier version of the Turquoise launcher, adding four side boosters to the first stage. Those side boosters actually are the same as the first and second stage. The fairing is also extended.
 
 ## Basic Build Guide
 
