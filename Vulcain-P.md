@@ -1,6 +1,6 @@
 <img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87324724-cc9a7c80-c530-11ea-821f-091f017d1ab5.png">
 
- Vulcain P is heavily based on Vulcain C, with an improved solid fuel second stage.
+>  Vulcain P is heavily based on Vulcain C, with an improved solid fuel second stage.
  
 ## Basic Build Guide
 
