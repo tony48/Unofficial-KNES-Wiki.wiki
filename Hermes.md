@@ -9,7 +9,7 @@
   * Hermes Ailerons L, R and C (Left, Right and Center)
   * Hermes Rudders L and R
   * 3x LH-35 Hermes Landing Gear
-  * 2x Aribrake For Hermes Space Shuttle
+  * 2x Airbrake For Hermes Space Shuttle
 * Hermes HRM
   * 2x Mk-91 "Calliosto" Monoprop Engine
 * Hera Grapple Robotic Arm
