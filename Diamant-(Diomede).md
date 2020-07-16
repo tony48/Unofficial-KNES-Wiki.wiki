@@ -1,4 +1,4 @@
-Diamant was the first French orbital rocket family. On 26 November 1965, a Diamant A successfully launched the first French satellite, Astérix.
+> Diamant was the first French orbital rocket family. On 26 November 1965, a Diamant A successfully launched the first French satellite, Astérix.
 
 | Launch Vehicle | First Stage | Second Stage | Third Stage |
 | -------------- | ----------- | ------------ | ----------- |
