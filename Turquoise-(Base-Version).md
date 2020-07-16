@@ -1,6 +1,6 @@
 <img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87249961-67785580-c462-11ea-83d1-0ea9d5b228ec.png">
 
-The Turquoise is a simple all-solid launcher using the same booster as first and second stage.
+> The Turquoise is a simple all-solid launcher using the same booster as first and second stage.
 
 ## Basic Build Guide
 
