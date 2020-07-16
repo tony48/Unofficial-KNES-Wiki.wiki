@@ -1,7 +1,7 @@
 
 <img align="right" width="250" src="https://user-images.githubusercontent.com/68129075/87248721-5d068d80-c45b-11ea-8320-6ed7324e7248.png">
 
-> Ariane 5 is a widely different design, breaking with the previous Ariane designs, in both style and size. The 5 is stille flying today. Ariane 5 has two main versions, A5 G and A5 ECA, different by their upper stages. An ATV version also flew to send the ATV cargo to the Space Station, and it was built to launch the Hermes space shuttle into orbit (which it never did).
+> Ariane 5 is a widely different design, breaking with the previous Ariane rockets, in both style and size. The Big 5 is still flying today, and it quickly became Europe's workhorse. Ariane 5 has two main versions, A5 G and A5 ECA, different by their upper stages. An ATV version also flew to send the ATV cargo to the Space Station, and it was built to launch the Hermes space shuttle into orbit (which it never did... until now I guess).
 
 
 ## Basic Build Guide - Ariane 5 G
