@@ -1,6 +1,6 @@
 <img align="right" width="200" src="https://user-images.githubusercontent.com/68129075/87323255-d15e3100-c52e-11ea-9826-40e492584ee6.png">
 
- Vulcain H is heavily based on Vulcain C, with an improved cryogenic third stage and a wider fairing.
+>  Vulcain H is heavily based on Vulcain C, with an improved cryogenic third stage and a wider fairing.
  
 ## Basic Build Guide
 
