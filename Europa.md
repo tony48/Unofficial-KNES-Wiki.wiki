@@ -87,3 +87,26 @@ Europa 2 is just an Europa 1 with a P064 as a fourth stage.
 * Blue Streak Size 1.5 Engine Mount (Variant 2)
 * 2x Blue Streak RZ-2 Rocket Engine
 
+## Europa 4 (Unflown)
+
+<img align="left" width="400" src="https://user-images.githubusercontent.com/35108858/87823310-0d500980-c841-11ea-955c-14cfd53845d9.png">
+
+### Second Stage
+* Knes Fairing (1.875m)
+* H8 "Taranis" Fuel Tanks
+* EP-18 Engine Plate (MakingHistory DLC or Restock+)
+* 2x HM7 "Zebulon" Liquid Fuel Engine
+
+### First Stage
+* Blue Streak Size 1.5 Fuel Tank C (Balloon Tank Variant)
+* Blue Streak Size 1.5 Fuel Tank C (Reinforced Tank Variant)
+  * 2x Radial Separator
+* Blue Streak Size 1.5 Engine Mount (Variant 2)
+* 2x Blue Streak RZ-2 Rocket Engine
+
+### Boosters
+* Knes Fairing (1.875m)
+* Blue Streak Size 1.5 Fuel Tank C (Balloon Tank Variant)
+* Blue Streak Size 1.5 Fuel Tank C (Reinforced Tank Variant)
+* Blue Streak Size 1.5 Engine Mount (Variant 2)
+* 2x Blue Streak RZ-2 Rocket Engine
