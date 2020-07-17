@@ -9,6 +9,7 @@
 | Europa 1        |          | Blue Streak | Penelope     | Astris      |              |
 | Europa 2        |          | Blue Streak | Penelope     | Astris      | P064         |
 | Europa 3A       |          | Blue Streak | H8           |             |              |
+| Europa 3N       |          | L-140       | H22          |             |              |
 | Europa 4        | 2x Blue Streak | Blue Streak | H8     |             |              |
 
 <img align="right" width="150" src="https://user-images.githubusercontent.com/35108858/87447782-fa330480-c5c8-11ea-8faf-82713188b69e.png">
@@ -38,7 +39,7 @@
 
 ## Europa 2
 
-Europa 2 is just an Europa 1 with a P064 as a fourth stage.
+Europa 2 is just an Europa 1 with a P064 as a fourth stage, to launch satellites in GTO.
 <img align="left" width="150" src="https://user-images.githubusercontent.com/35108858/87811776-2cdd3700-c82d-11ea-91c7-b2f6aeec9c09.png">
 
 ### Fourth Stage 
@@ -107,6 +108,20 @@ Europa 2 is just an Europa 1 with a P064 as a fourth stage.
 <br />
 <br />
 <br />
+
+## Europa 3N (Unflown)
+
+### Second Stage
+* Knes Fairing (2.5m)
+* H22 "LadyBee" Fuel Tanks
+  * 4x L3S "Leprechaun" Separatron
+* EP-25 Engine Plate (MakingHistory DLC or Restock+)
+  * 2x HM7 "Zebulon" Liquid Fuel Engine
+
+### First Stage
+* Ariane L-140 "Drakkar" Stage
+  * 4x L3S "Goblin" Separatron
+  * 4x KEREB-D "Beauty" Fin
 
 ## Europa 4 (Unflown)
 
