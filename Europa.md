@@ -98,18 +98,10 @@ Europa 2 is just an Europa 1 with a P064 as a fourth stage, to launch satellites
 * Blue Streak Size 1.5 Engine Mount (Variant 2)
 * 2x Blue Streak RZ-2 Rocket Engine
 
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 
 ## Europa 3N (Unflown)
+
+<img align="left" width="150" src="https://user-images.githubusercontent.com/35108858/87836060-e30c4500-c85c-11ea-88d1-1b3cf09db890.png">
 
 ### Second Stage
 * Knes Fairing (2.5m)
@@ -123,9 +115,26 @@ Europa 2 is just an Europa 1 with a P064 as a fourth stage, to launch satellites
   * 4x L3S "Goblin" Separatron
   * 4x KEREB-D "Beauty" Fin
 
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
+
 ## Europa 4 (Unflown)
 
-<img align="left" width="400" src="https://user-images.githubusercontent.com/35108858/87823310-0d500980-c841-11ea-955c-14cfd53845d9.png">
+<img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/87823310-0d500980-c841-11ea-955c-14cfd53845d9.png">
 
 ### Second Stage
 * Knes Fairing (1.875m)
