@@ -3,6 +3,15 @@
 
 **THIS CRAFT NEEDS [CRE](https://forum.kerbalspaceprogram.com/index.php?/topic/177388-19x-cre-stockalike-british-rocketry-2026042020/) TO BE BUILT.**
 
+## Variants
+
+| Launch Vehicles | Boosters | First Stage | Second Stage | Third Stage | Fourth Stage |
+| --------------- | -------- | ----------- | ------------ | ----------- | ------------ |
+| Europa 1        |          | Blue Streak | Penelope     | Astris      |              |
+| Europa 2        |          | Blue Streak | Penelope     | Astris      | P064         |
+| Europa 3A       |          | Blue Streak | H8           |             |              |
+| Europa 4        | 2x Blue Streak | Blue Streak | H8     |             |              |
+
 ## Basic Build Guide
 
 ## Europa 1
@@ -86,6 +95,17 @@ Europa 2 is just an Europa 1 with a P064 as a fourth stage.
 * Blue Streak Size 1.5 Fuel Tank C (Reinforced Tank Variant)
 * Blue Streak Size 1.5 Engine Mount (Variant 2)
 * 2x Blue Streak RZ-2 Rocket Engine
+
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 
 ## Europa 4 (Unflown)
 
