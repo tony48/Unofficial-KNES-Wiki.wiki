@@ -101,16 +101,18 @@ Europa 2 is just an Europa 1 with a P064 as a fourth stage, to launch satellites
 
 ## Europa 3N (Unflown)
 
-<img align="left" width="150" src="https://user-images.githubusercontent.com/35108858/87836060-e30c4500-c85c-11ea-88d1-1b3cf09db890.png">
+<img align="left" width="150" src="https://user-images.githubusercontent.com/35108858/87853365-48048100-c8d7-11ea-9439-3061535f9a05.png">
 
 ### Second Stage
-* Knes Fairing (2.5m)
-* H22 "LadyBee" Fuel Tanks
+* Knes Fairing (1.875m)
+* Probe Core "Minus" Avionics System
+* H10 "Belenos" Fuel Tanks
   * 4x L3S "Leprechaun" Separatron
-* EP-25 Engine Plate (MakingHistory DLC or Restock+)
+* EP-18 Engine Plate (MakingHistory DLC or Restock+)
   * 2x HM7 "Zebulon" Liquid Fuel Engine
 
 ### First Stage
+* Knes Fairing (2.5m)
 * Ariane L-140 "Drakkar" Stage
   * 4x L3S "Goblin" Separatron
   * 4x KEREB-D "Beauty" Fin
