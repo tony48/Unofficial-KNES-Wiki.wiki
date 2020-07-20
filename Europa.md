@@ -101,7 +101,7 @@ Europa 2 is just an Europa 1 with a P064 as a fourth stage, to launch satellites
 
 ## Europa 3N (Unflown)
 
-<img align="left" width="150" src="https://user-images.githubusercontent.com/35108858/87853365-48048100-c8d7-11ea-9439-3061535f9a05.png">
+<img align="left" width="150" src="(https://user-images.githubusercontent.com/35108858/87959980-a66d6300-ca81-11ea-937c-7601a80f5928.png">
 
 ### Second Stage
 * Knes Fairing (1.875m)
