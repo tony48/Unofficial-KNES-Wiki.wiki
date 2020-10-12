@@ -5,7 +5,7 @@
 
 | Ariane 6 Variant| Boosters        | First Stage | Second Stage | Third Stage |
 | --------------- | --------------- | ----------- | ------------ | ----------- |
-| Quadri-Vulcain  |                 | EPC - 4x Vulcain        | EPS          |           |
+| Quadri-Vulcain  |                 | EPC - 4x Vulcain        | ESC Vinci          |           |
 | PPH A           |                 | 3x P80        | P80          | Poodle / X200-16 Cryo|
 | PPH B           |                 | 3x P80 Guepiere| P80          | Poodle / X200-16 Cryo|
 | PPH C           | 6x Thumper      | P120E        | Poodle / X200-32 Cryo| |
