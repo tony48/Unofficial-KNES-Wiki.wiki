@@ -41,7 +41,7 @@ A 100% Knes version (with the stock mk1-3 pod) is available at the bottom of the
 <br>
 
 ## Knes-Only Version
-<img align="right" width="300" src="https://user-images.githubusercontent.com/35108858/95796172-33f3d400-0cba-11eb-82d6-9bc1c1d22edb.png
+<img align="right" width="250" src="https://user-images.githubusercontent.com/35108858/95796172-33f3d400-0cba-11eb-82d6-9bc1c1d22edb.png
 ">
 
 ### Orbital Module
