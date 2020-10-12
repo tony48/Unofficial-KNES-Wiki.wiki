@@ -11,7 +11,7 @@ A 100% Knes version (with the stock mk1-3 pod) is available at the bottom of the
 
 ## Real Version (Needs BDB)
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/35108858/95795651-e1fe7e80-0cb8-11eb-9c09-7962321ef8ee.png
+<img align="right" width="300" src="https://user-images.githubusercontent.com/35108858/95796798-d3fe2d00-0cbb-11eb-8361-405c66f233a4.png
 ">
 
 ### Orbital Module
@@ -20,7 +20,7 @@ A 100% Knes version (with the stock mk1-3 pod) is available at the bottom of the
   * 4x 0° "Bottlaender" Front RCS
 * ATV "Amaldi" Pressurised Module
   * ATV "Leproux" Antenna
-* ATV "Lemaitre" Nose Adapter (2.5 to 0.9375)
+* ATV "Lemaitre" Nose Adapter (1.25 to 0.9375)
 
 ### Command Module
 * Kane-11-PMX3 1.25m Parachute Mount
