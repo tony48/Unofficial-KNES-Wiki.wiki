@@ -1,7 +1,7 @@
 <img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/95795724-140fe080-0cb9-11eb-96fd-792b34a81037.png
 ">
 
-> What if you take an ATV, and put an Apollo-like capsule in the middle of it? Well that's a bit more complicated than that, but here is the CSTS !
+> What if you take an ATV, and put an Apollo-like capsule in the middle of it? The CSTS might not be the most beautiful spacecraft in the world, but it's a great way of reusing technologies!
 
 **Warning THIS CRAFT NEEDS [BDB](https://forum.kerbalspaceprogram.com/index.php?/topic/122020-173-1101-bluedog-design-bureau-stockalike-saturn-apollo-and-more-v163-%D1%82%D0%B8%D1%82%D0%B0%D0%BD-hotfix-2aug2020/) TO BE BUILT.**
 
