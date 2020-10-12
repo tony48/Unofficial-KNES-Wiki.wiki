@@ -15,7 +15,7 @@ On some variants of Ariane 4, fuel was removed to get a TWR over 1. For best res
 | Ariane 44L     | 4x PAL          | 100%                      |
 | Ariane 44LP    | 2x PAP + 2x PAL | 100%                      |
 
-**Please note that only the 42P and 44P have fins.**
+**Please note that only the 42L and 44L have fins.**
 
 <img align="right" width="100" src="https://user-images.githubusercontent.com/68129075/87247576-e49cce00-c454-11ea-9d8e-a4f2a13ef35d.png">
 
