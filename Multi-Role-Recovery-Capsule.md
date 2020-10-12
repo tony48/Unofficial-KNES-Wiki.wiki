@@ -41,7 +41,7 @@
 
  The Rescue Service Module is the baseline SM for the MRK lifeboat. This SM comes with attachement for two RCS thrusters, an antenna and a solar panel. It's also fitted with solid fuel Separatrons.
 
-### Bluid Guide
+### Build Guide
 * Multi-Role Kapsule Rescue SM
 * 2x 90° MRK-6f Thrusters
 * MRK-5a Antenna
@@ -55,8 +55,8 @@
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87313913-d9b06f00-c522-11ea-91b8-b9e737a7cc57.png">
 
 
-### Bluid Guide
-* Multi-Role Kapsule Rescue SM
+### Build Guide
+* Multi-Role Kapsule Cargo SM
 * 2x 90° MRK-6f Thrusters
 * MRK-5a Antenna
 * MRK-3a Solar Panel
@@ -69,7 +69,7 @@
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87314799-044ef780-c524-11ea-805c-dd1651366cfb.png">
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87314929-234d8980-c524-11ea-8f4d-0aa9e4725cb6.png">
 
-### Bluid Guide
+### Build Guide
 * Multi-Role Kapsule Rescue SM
 * 2x 90° MRK-6f Thrusters
 * MRK-5a Antenna
