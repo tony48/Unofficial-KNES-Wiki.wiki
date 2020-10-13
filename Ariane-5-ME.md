@@ -10,7 +10,7 @@
 * Ariane "Behaviour" Medium Fuel Tank
 * Probe Core "Cortex" Avionics System
   * 2x Mk-61 "Zorg" RCS Pod
-* RE-L10 "Poodle" Liquid Fuel Engine
+* RE-L10 "Poodle" Liquid Fuel Engine (One Bell Variant)
 
 ### First Stage
 * Decoupler G2500
