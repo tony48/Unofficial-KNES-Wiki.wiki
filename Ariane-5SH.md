@@ -14,7 +14,7 @@
 * Ariane "Slender" Small Fuel Tank
 * Ariane "Behaviour" Medium Fuel Tank
   * 4x Mk-61 "Zorg" RCS Pod
-* EP-37 Engine Plate (par of the Making History DLC)
+* EP-37 Engine Plate
   * Attach Node: Double
   * Variant: Medium
 * 2x Re-I2 "Skiff" Liquid Fuel Engine
