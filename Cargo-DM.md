@@ -29,9 +29,9 @@
 
 ### Build Guide
 * Multi-Role Kapsule Rescue SM
-* 2x 90° MRK-6f Thrusters
-* MRK-5a Antenna
-* MRK-3a Solar Panel
+  * 2x 90° MRK-6f Thrusters
+  * MRK-5a Antenna
+  * MRK-3a Solar Panel
 
 ## Cargo SM
 
@@ -42,10 +42,12 @@
 
 
 ### Build Guide
-* Multi-Role Kapsule Rescue SM
-* 2x 90° MRK-6f Thrusters
-* MRK-5a Antenna
-* MRK-3a Solar Panel
+* Multi-Role Kapsule Cargo SM
+  * 2x 90° MRK-6f Thrusters
+  * MRK-5a Antenna
+  * 2x MRK-3b Solar Panel
+* L-07 "Racoon" Service Module
+* K-0625 "Pingu" EndCap
 
 
 ## Extended SM
@@ -56,7 +58,14 @@
 <img align="right" width="350" src="https://user-images.githubusercontent.com/68129075/87314929-234d8980-c524-11ea-8f4d-0aa9e4725cb6.png">
 
 ### Build Guide
-* Multi-Role Kapsule Rescue SM
-* 2x 90° MRK-6f Thrusters
-* MRK-5a Antenna
-* MRK-3a Solar Panel
+* Multi-Role Kapsule Extended SM
+  * 2x 90° MRK-6f Thrusters
+  * MRK-5a Antenna
+  * 2x MRK-3b Solar Panel
+* HM4 "Themis" Cryogenic Engine
+
+# User guide
+
+* The DMs and SMs are usually combined this way: Recovery DM with Rescue SM, Classic DM with Extended SM and Classic DM with Cargo SM.
+
+* Obviously, feel free to recombine them as you want. There will hopefully be no compatibility problems.
