@@ -4,6 +4,8 @@
 
 > While you were inspecting the rocket, you found something written on the first stage engine plate: *"...Run..."*. After deliberation with the chief engineer and the company's CEO, you agreed that it has to do with the "Green Run" campain that the rocket went through, even though you began to be worried about this Indiand burial ground that creepy old guy warned you about... 
 
+**TO BUILD THIS LAUNCHER YOU WILL NEED RESTOCK+ OR THE MH DLC**
+
 ## Basic Build Guide
 ### Second Stage
 * Payload Adapter K-250 "Kylda"
@@ -17,11 +19,11 @@
   * Variant: Medium
 * 2x Re-I2 "Skiff" Liquid Fuel Engine
 
-### First Stage
+### First Stage (you need the Making History DLC or Restock+ to build this stage)
 * Kerbodyne S3-S4 Adapter Tank
 * Kerbodyne S4-64 Fuel Tank
 * Kerbodyne S4-512 Fuel Tank
-* EP-50 Engine Plate (par of the Making History DLC)
+* EP-50 Engine Plate
   * Attach Node: 4x1
 
 ### Boosters
