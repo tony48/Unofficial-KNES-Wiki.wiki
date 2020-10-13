@@ -66,6 +66,6 @@
 
 # User guide
 
-* The DMs and SMs are usually combined this way: Recovery DM with Rescue SM, Classic DM with Extended SM and Classic DM with Cargo SM.
+* The DMs and SMs are usually combined this way: Recovery DM with Rescue SM, Classic DM with Extended SM and Cargo DM with Cargo SM.
 
 * Obviously, feel free to recombine them as you want. There will hopefully be no compatibility problems.
