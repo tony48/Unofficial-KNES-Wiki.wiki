@@ -5,7 +5,8 @@
 
 | Ariane 5 Variant| Boosters        | First Stage     | Second Stage | Third Stage |
 | --------------- | --------------- | -----------     | ------------ | ----------- |
-| C               |                 | EPC - 4x Vulcain| HM60 - Behaviour | ESC         |
+| Ariane 5 ME     | 2x EAP          | EPC             | ESC-B        |             |
+| Ariane 5C       |                 | EPC - 4x Vulcain| HM60 - Behaviour | ESC         |
 | Ariane 50       |                 | L220N                       | HM60 - H45|
 | Ariane 52P      | 2x PAP          | L220N                        | HM60 - H45 |
 | Ariane 52L      | 2x PAL          | L220N                        | HM60 - H45|
