@@ -7,7 +7,7 @@
 ## Basic Build Guide - Ariane 5 G
 
 ### Second Stage
-* Payload Adapter K-250 "Kyida" / Dual Payload Adapter K-375 "Kylda"
+* Payload Adapter K-250 "Kylda" / Dual Payload Adapter K-375 "Kylda"
 * 3.75m Fairing
 * Probe Core "Cortex" Avionics System
   * 2x Mk-61 "Zorg" RCS Pod
@@ -30,7 +30,7 @@
 <img align="right" width="230" src="https://user-images.githubusercontent.com/68129075/87249370-0602b780-c45f-11ea-949c-12f7a1a4f46b.png">
 
 ### Second Stage
-* Payload Adapter K-250 "Kyida" / Dual Payload Adapter K-375 "Kylda"
+* Payload Adapter K-250 "Kylda" / Dual Payload Adapter K-375 "Kylda"
 * 3.75m Fairing
 * **Ariane "Slender" Small Fuel tank**
 * Probe Core "Cortex" Avionics System
