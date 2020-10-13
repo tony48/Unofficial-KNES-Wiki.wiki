@@ -1,4 +1,4 @@
->  Ariane 50 is an Ariane 5 concept much closer to the previous Ariane rockets. It's basicaly an Ariane 4 with larger tanks and a fifth first stage engine. Just like Ariane 40, it womes with a whole lot of different variants, fitted with both solid and/or liquid fuel stages.
+>  Ariane 50 is an Ariane 5 concept much closer to the previous Ariane rockets. It's basicaly an Ariane 4 with larger tanks and a fifth first stage engine. Just like Ariane 40, it comes with a whole lot of different variants, fitted with both solid and/or liquid fuel stages.
 
 ### Fuel Levels
 
