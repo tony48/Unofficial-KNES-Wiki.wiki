@@ -19,7 +19,8 @@
   * Variant: Medium
 * 2x Re-I2 "Skiff" Liquid Fuel Engine
 
-### First Stage (you need the Making History DLC or Restock+ to build this stage)
+### First Stage 
+You need the Making History DLC or Restock+ to build this stage
 * Kerbodyne S3-S4 Adapter Tank
 * Kerbodyne S4-64 Fuel Tank
 * Kerbodyne S4-512 Fuel Tank
