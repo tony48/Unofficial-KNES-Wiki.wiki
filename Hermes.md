@@ -83,4 +83,4 @@ Not happy with the Structural Dock? Want more space for your kerbals? The Dockin
 
 When this Hermes was designed, Ariane 5 was choosed as the launcher. But we are in 1978, and the design for Ariane 5 isn't fixed yet. The drawings from that year shows Hermes on top of an [Ariane 54P](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-50), but you can launch it on a normal Ariane 5(G) or even an Ariane 5C if you want to.
 
-<img align="right" width="750" src="https://user-images.githubusercontent.com/35108858/103467285-9d184000-4d1b-11eb-8c12-53ef5521a5fa.png">
+<img align="right" width="900" src="https://user-images.githubusercontent.com/35108858/103467285-9d184000-4d1b-11eb-8c12-53ef5521a5fa.png">
