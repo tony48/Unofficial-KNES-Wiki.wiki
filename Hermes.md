@@ -6,6 +6,9 @@
  *Knes comes with two decals for the Hermes Space Shuttle: Mk1 and Mk2. It's just a visual feature.*
 
 ## Basic Build Guide
+
+<img align="right" width="500" src="https://user-images.githubusercontent.com/68129075/87436192-ffa24600-c5ec-11ea-9efe-73a38b6fd161.png">
+
 * Hermes Space Shuttle
   * Hermes Ailerons L, R and C (Left, Right and Center)
   * Hermes Rudders L and R
@@ -16,7 +19,7 @@
 * Hera Grapple Robotic Arm
 * ECBM (for MRK)
 
-<img align="right" width="500" src="https://user-images.githubusercontent.com/68129075/87436192-ffa24600-c5ec-11ea-9efe-73a38b6fd161.png">
+
 
 
 <br />
