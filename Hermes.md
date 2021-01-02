@@ -35,7 +35,10 @@
 * Callisto Space Shuttle
   * 2x Callisto Space Shuttle Wings
     * Callisto Space Shuttle Elevon
+    * LH-35 Hermes Landing Gear
   * Calliston "OME" Monoprop Engine
+  * Callisto Space Shuttle Rudder
+  * LH-35 Hermes Landing Gear
   * Any bay module
 
 <br />
