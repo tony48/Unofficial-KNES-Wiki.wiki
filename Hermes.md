@@ -74,3 +74,16 @@ Not happy with the Structural Dock? Want more space for your kerbals? The Dockin
 * Callisto Docking Module
   * K-06 "Arcas" Docking Port Jr. or any docking port you want
 
+## The Launcher
+
+<img align="left" width="100" src="https://user-images.githubusercontent.com/35108858/103467227-f0d65980-4d1a-11eb-90c4-45cab14f1a16.png">
+
+When this Hermes was designed, Ariane 5 was choosed as the launcher. But we are in 1978, and the design for Ariane 5 isn't fixed yet. Most of the drawings from that year shows Hermes on top of an [Ariane 54P](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-50).
+
+
+
+
+
+
+
+<img align="right" width="800" src="https://user-images.githubusercontent.com/35108858/103467285-9d184000-4d1b-11eb-8c12-53ef5521a5fa.png">
