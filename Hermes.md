@@ -76,14 +76,10 @@ Not happy with the Structural Dock? Want more space for your kerbals? The Dockin
 
 ## The Launcher
 
-<img align="left" width="100" src="https://user-images.githubusercontent.com/35108858/103467227-f0d65980-4d1a-11eb-90c4-45cab14f1a16.png">
+<img align="left" width="100" src="https://user-images.githubusercontent.com/35108858/103467717-c63acf80-4d1f-11eb-8438-980010375d8f.png">
+<img align="left" width="160" src="https://user-images.githubusercontent.com/35108858/103467833-267e4100-4d21-11eb-8119-4d04a533c296.png">
+<img align="left" width="100" src="https://user-images.githubusercontent.com/35108858/103467958-48c48e80-4d22-11eb-85f5-4e26f1b4c1a1.png">
 
-When this Hermes was designed, Ariane 5 was choosed as the launcher. But we are in 1978, and the design for Ariane 5 isn't fixed yet. Most of the drawings from that year shows Hermes on top of an [Ariane 54P](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-50).
+When this Hermes was designed, Ariane 5 was choosed as the launcher. But we are in 1978, and the design for Ariane 5 isn't fixed yet. The drawings from that year shows Hermes on top of an [Ariane 54P](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-50), but you can launch it on a normal Ariane 5 or even an Ariane 5C if you want to.
 
-
-
-
-
-
-
-<img align="right" width="800" src="https://user-images.githubusercontent.com/35108858/103467285-9d184000-4d1b-11eb-8c12-53ef5521a5fa.png">
+<img align="right" width="750" src="https://user-images.githubusercontent.com/35108858/103467285-9d184000-4d1b-11eb-8c12-53ef5521a5fa.png">
