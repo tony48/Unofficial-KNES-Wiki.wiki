@@ -41,15 +41,36 @@
 <br />
 <br />
 
-### Bay Modules
+## Bay Modules
 
-#### Crew Module
+### Crew Module
 
-<img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/103465937-53752880-4d0e-11eb-8c1f-6943eadbd29b.png">
+<img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/103466683-0a74a280-4d15-11eb-9c34-78dcf33450b4.png">
 
 So you want to take all the KSC staff in orbit? With the Crew Module, you can! It adds 6 seats to Hermes, and a node for a docking port.
 
-**Build Guide**
+#### Build Guide
 * Callisto Crew Module
   * OX-STAT-XL Photovoltaic Panels
   * K-06 "Arcas" Docking Port Jr. or any docking port you want
+
+<img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/103466720-51fb2e80-4d15-11eb-960f-d5043e34f927.png">
+
+### Structural Dock
+
+If you need to carry a payload with you, and a docking port, the Structural Dock is a good choice.
+
+#### Build Guide
+* Callisto Structural Dock
+  * K-06 "Arcas" Docking Port Jr. or any docking port you want
+
+### Docking Module
+
+<img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/103466739-8e2e8f00-4d15-11eb-9abd-c6421ff02331.png">
+
+Not happy with the Structural Dock? Want more space for your kerbals? The Docking Module is a shortened crew module with 2 seats and a docking port to provide you more space for a payload in the cargo bay.
+
+#### Build Guide
+* Callisto Docking Module
+  * K-06 "Arcas" Docking Port Jr. or any docking port you want
+
