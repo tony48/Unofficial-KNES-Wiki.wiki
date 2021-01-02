@@ -45,6 +45,11 @@
 
 #### Crew Module
 
-<img align="left" width="300" src="https://user-images.githubusercontent.com/35108858/103465937-53752880-4d0e-11eb-8c1f-6943eadbd29b.png">
+<img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/103465937-53752880-4d0e-11eb-8c1f-6943eadbd29b.png">
 
 So you want to take all the KSC staff in orbit? With the Crew Module, you can! It adds 6 seats to Hermes, and a node for a docking port.
+
+**Build Guide**
+* Callisto Crew Module
+  * OX-STAT-XL Photovoltaic Panels
+  * K-06 "Arcas" Docking Port Jr. or any docking port you want
