@@ -41,7 +41,8 @@
   * LH-35 Hermes Landing Gear
   * Any bay module
 
-<br />
+The original design had a parachute in the nose, for abort landings in the water. Although it isn't included in KNES, you can put a stock parachute in it, for testing purposes of course.
+
 <br />
 <br />
 
