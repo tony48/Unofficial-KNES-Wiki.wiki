@@ -15,14 +15,23 @@ On some variants of Ariane 50, fuel was removed to get a TWR over 1. For best re
 | Ariane 54L     | 4x PAL          | 100%                      |
 | Ariane 54LP    | 2x PAP + 2x PAL | 100%                      | 
 
-<img align="right" width="120" src="https://user-images.githubusercontent.com/68129075/87352637-b0600500-c55b-11ea-945a-850a9c1cbe19.png">
+<img align="right" width="120" src="https://user-images.githubusercontent.com/35108858/103490202-344ac980-4de8-11eb-8785-f30f6559ecd6.png">
 
 ## Basic Build Guide - Ariane 50
 
-### Second Stage
+### Fairing
 * Payload Adapter K-125 "Kylda"
 * 2.5m Fairing
+
+### (Optional) Third Stage
+This stage is only used for GTO missions.
 * Probe Core "Hera" Avionics System
+* Rockomax X200-16 Fuel Tank (ESA Variant)
+* HM7 "Zebulon" Liquid Fuel Engine
+* Decoupler G09375
+* 2.5m Fairing
+
+### Second Stage
 * H45 "BigBoi" Fuel Tank
 * HM60 "Themis" Liquid Fuel Engine
   * 4x 0° L3S "Leprechaun" Separatron
