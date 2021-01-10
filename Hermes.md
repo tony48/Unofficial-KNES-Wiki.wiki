@@ -69,11 +69,33 @@ If you need to carry a payload with you, and a docking port, the Structural Dock
 * Callisto Structural Dock
   * K-06 "Arcas" Docking Port Jr. or any docking port you want
 
+### Structural Dock with Utility Module
+
+You can use the aft port of the Structural Dock to attach a spacelab like module.
+
+<img align="right" width="375" src="https://user-images.githubusercontent.com/35108858/104131951-0a455a00-5348-11eb-85e3-044996659de9.png">
+
+#### MiraGino Cargo Module
+Strucural Dock
++
+* Adapter KB-0625 "Maia"
+* Small "MiraGino" Pressurised Module
+* Small "MiraGino" Pressurised Module
+
+<img align="right" width="375" src="https://user-images.githubusercontent.com/35108858/104132318-99537180-534a-11eb-8e4f-85f6578c9849.png">
+
+#### Science Lab or Crystallisation Facility
+Strucural Dock
++
+* Adapter KB-0625 "Maia"
+* Crystallisation Facility Module "Eternity" OR Science Module "Busy"
+* Adapter KB-0625 "Maia"
+
 ### Docking Module
 
 <img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/103466739-8e2e8f00-4d15-11eb-9abd-c6421ff02331.png">
 
-Not happy with the Structural Dock? Want more space for your kerbals? The Docking Module is a shortened crew module with 2 seats and a docking port to provide you more space for a payload in the cargo bay.
+Not happy with the Structural Dock? Want more space for your kerbals? The Docking Module is a shortened crew module with 2 seats and a docking port to provide you space for your payload AND your kerbals in the cargo bay.
 
 #### Build Guide
 * Callisto Docking Module
@@ -85,6 +107,6 @@ Not happy with the Structural Dock? Want more space for your kerbals? The Dockin
 <img align="left" width="160" src="https://user-images.githubusercontent.com/35108858/103467833-267e4100-4d21-11eb-8119-4d04a533c296.png">
 <img align="left" width="100" src="https://user-images.githubusercontent.com/35108858/103467958-48c48e80-4d22-11eb-85f5-4e26f1b4c1a1.png">
 
-When this Hermes was designed, Ariane 5 was choosed as the launcher. But we are in 1978, and the design for Ariane 5 isn't fixed yet. The drawings from that year shows Hermes on top of an [Ariane 54P](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-50), but you can launch it on a normal Ariane 5(G) or even an Ariane 5C if you want to.
+When this Hermes was designed, Ariane 5 was chosen as the launcher. But we are in 1978, and the design for Ariane 5 isn't fixed yet. The drawings from that year shows Hermes on top of an [Ariane 54P](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Ariane-50), but you can launch it on a normal Ariane 5(G) or even an Ariane 5C if you want to.
 
 <img align="right" width="900" src="https://user-images.githubusercontent.com/35108858/103467285-9d184000-4d1b-11eb-8c12-53ef5521a5fa.png">
