@@ -43,6 +43,9 @@
 
 The original design had a parachute in the nose, for abort landings in the water. Although it isn't included in KNES, you can put a stock parachute in it, for testing purposes of course.
 
+<img align="right" width="350" src="https://user-images.githubusercontent.com/35108858/105220853-4c2f8680-5b26-11eb-95b2-075f3d97d2e8.png">
+
+<br />
 <br />
 <br />
 
@@ -51,7 +54,7 @@ The original design had a parachute in the nose, for abort landings in the water
 ### Crew Module
 
 <img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/103466683-0a74a280-4d15-11eb-9c34-78dcf33450b4.png">
-<img align="right" width="350" src="https://user-images.githubusercontent.com/35108858/105220853-4c2f8680-5b26-11eb-95b2-075f3d97d2e8.png">
+
 
 So you want to take all the KSC staff in orbit? With the Crew Module, you can! It adds 6 seats to Hermes, and a node for a docking port.
 
