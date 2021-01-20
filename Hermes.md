@@ -81,6 +81,7 @@ You can use the aft port of the Structural Dock to attach a spacelab like module
 
 #### MiraGino Cargo Module
 With the MiraGina Module, you can bring supplies with you to your station!
+
 Strucural Dock
 +
 * Adapter KB-0625 "Maia"
@@ -91,7 +92,8 @@ Strucural Dock
 
 #### Science Lab or Crystallisation Facility
 These modules can be very useful in careers. The Science Lab does the same thing as the stock lab, making science from data, and the crystallisation facility makes Crystal, which you can bring back to Kerbin to get funds.
-Strucural Dock
+
+Structural Dock
 +
 * Adapter KB-0625 "Maia"
 * Crystallisation Facility Module "Eternity" OR Science Module "Busy"
