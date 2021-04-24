@@ -52,7 +52,7 @@ A 100% Knes version (but with a french second stage) is available at the bottom 
   * 2x KEREB-D "Iconoclast" Fin
   * 2x KEREB-D "Reactionnary" Fin
 
-<img align="center" width="1000" src="https://user-images.githubusercontent.com/35108858/115975801-f2c86080-a535-11eb-8687-6714c63ed880.png
+<img align="center" width="800" src="https://user-images.githubusercontent.com/35108858/115975801-f2c86080-a535-11eb-8687-6714c63ed880.png
 ">
 
 
