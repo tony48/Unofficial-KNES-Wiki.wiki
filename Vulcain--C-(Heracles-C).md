@@ -19,5 +19,4 @@
 
 ### First Stage
 * Decoupler G1875
-* MLF-12 "Calypso" Fuel Tank
 * Heracles "Arcas" Stage
