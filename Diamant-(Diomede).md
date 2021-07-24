@@ -11,6 +11,7 @@
 | Launch Vehicle | Boosters | First Stage | Second Stage | Third Stage | Fourth Stage |
 | -------------- | -------- | ----------- | ------------ | ----------- | ------------ |
 | Diamant 2      |          | Dumby       | TinyBoi      | Baby        |              |
+| Diamant 10t    |          | Dumby       | Insurgent    | Mutineer    |              |
 | Super Diamant  |          | Chunky      | Insurgent    | Mutineer    |              |
 | Hyper Diamant  | 4x Hector | Chunky     | Dumby        | Obelix      | Mutineer     |
 | Advanced Diamant |        | Penelope    | Dumby        | Obelix      | Mutineer     |
