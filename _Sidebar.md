@@ -5,6 +5,7 @@
   * [Diamant B](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-B)
   * [Diamant BP4](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-BP4)
   * [Diamant 2](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-2)
+  * [Diamant 10t](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Diamant-10t)
   * [Super Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Super-Diamant)
   * [Hyper Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Hyper-Diamant)
   * [Advanced Diamant](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Advanced-Diamant)
