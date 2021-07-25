@@ -4,14 +4,14 @@
 
 | Launch Vehicle             | Boosters | First Stage | Second Stage | Third Stage |
 | -------------------------- | -------- | ----------- | ------------ | ----------- |
-| Diogene (First Concept)    |          | Flashy      | Pistache     | Nano        |
+| Diamant-Hydrogene (First Concept)    |          | Flashy      | Pistache     | Nano        |
 | Diogene 1 (Second Concept) |          | Chunky      | Dumby        | Pistache    |
 | Diogene 2                  | 2x Chunky | Vespa      | Dumby        | Pistache    |
 
 ## Basic Build Guide
 <img align="right" width="150" src="https://user-images.githubusercontent.com/35108858/87250375-557ebe80-c432-11ea-9ccd-6d2a2822f724.png">
 
-## Diogene (First Concept)
+## Diamant-Hydrogene (First Concept)
 
 ### Third Stage
 
