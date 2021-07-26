@@ -3,7 +3,7 @@
 > The Turquoise C is a french equivalent of Europa 1 with five P16 as the first stage. 
 ## Basic Build Guide
 
-### Third Stage
+### Fourth Stage
 * AGI-D "Loop" Decoupler
 * KEREB-D "Assiduous" Fairing
 * KEREB-D "Mutineer" P064 Booster
