@@ -39,7 +39,7 @@
 
 ## Europa 2
 
-Europa 2 is just an Europa 1 with a P064 as a fourth stage, to launch satellites in GTO.
+Europa 2 is a Europa 1 with a P064 as a fourth stage, to launch satellites in GTO.
 <img align="left" width="150" src="https://user-images.githubusercontent.com/35108858/87811776-2cdd3700-c82d-11ea-91c7-b2f6aeec9c09.png">
 
 ### Fourth Stage 
