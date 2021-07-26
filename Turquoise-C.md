@@ -1,15 +1,12 @@
 <img align="right" width="450" src="https://user-images.githubusercontent.com/35108858/127014380-8ea4500e-d87f-42d7-93b4-782d1824fbfe.png">
 
-> The Turquoise C is an heavier version of the Turquoise launcher, adding four side boosters to the first stage. Those side boosters actually are the same as the first and second stage. The fairing is also extended.
-
+> The Turquoise C is a french equivalent of Europa 1 with five P16 as the first stage. 
 ## Basic Build Guide
 
 ### Third Stage
 * AGI-D "Loop" Decoupler
 * KEREB-D "Assiduous" Fairing
 * KEREB-D "Mutineer" P064 Booster
-
-
 
 ### Third Stage
 * KEREB-D "Fomenter" Decoupler
