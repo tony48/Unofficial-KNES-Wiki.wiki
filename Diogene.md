@@ -1,3 +1,5 @@
+<img align="center" width="800" src="https://user-images.githubusercontent.com/35108858/127702419-85c8c469-9c76-40a8-a1ab-3cb795c902d1.png">
+
 > Diogene (DIamant hydrOGENE) was a rocket based on Diamant, with cryogenic stages instead of solid stages.
 
 ## Variants
