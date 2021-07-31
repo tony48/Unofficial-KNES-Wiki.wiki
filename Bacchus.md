@@ -1,4 +1,4 @@
-<img align="right" width="120" src="https://user-images.githubusercontent.com/35108858/127750886-69c52727-51d2-4951-8b61-e80a25b28273.png">
+<img align="right" width="200" src="https://user-images.githubusercontent.com/35108858/127750886-69c52727-51d2-4951-8b61-e80a25b28273.png">
 
 >  The Bacchus, or Super Vulcain, is way more powerful than any previous version of Vulcain. It reuses the "Cluster-Of-Four" thing, but at a whole new scale: the cluster is built with 4 Carmen first stages, and then someone strapped an entire Carmen on top of that. As a result, you get a quite impressive rocket !
 
