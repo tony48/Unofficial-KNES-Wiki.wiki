@@ -13,7 +13,7 @@
 * **C-R12 "Penelope" Rocket Engine**
 
 ### Second Stage
-* 8=**Decoupler G1875**
+* **Decoupler G1875**
 * **Heracles "Arcas" Stage**
 
 ### First Stage
