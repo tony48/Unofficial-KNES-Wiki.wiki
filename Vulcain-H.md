@@ -8,7 +8,7 @@
 * AGI-D "Loop" Decoupler
 * KEREB-D "Assiduous Fairing
 * **1.25m Fairing**
-* **S3 "Avroom" avionics
+* **S3 "Avroom" avionics**
 * **HM4-125 Fuel Tank**
 * **HM-4 "Themis" Cryogenic Engine** 
 
