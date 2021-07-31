@@ -83,8 +83,10 @@ A 100% Knes version (but with a french second stage) is available at the bottom 
   * 4x KEREB-D "Iconoclast" Fin
 
 ## Knes-Only Version
+
 <img align="right" width="250" src="https://user-images.githubusercontent.com/35108858/87247236-86ee8e80-c420-11ea-8e5b-6f9091d205e6.png
 ">
+
 ### Third Stage
 * AGI-D "Loop" Decoupler
 * KEREB-D "Assiduous" fairing
