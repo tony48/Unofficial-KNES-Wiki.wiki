@@ -1,4 +1,4 @@
-<img align="right" width="200" src="https://user-images.githubusercontent.com/35108858/127750080-839dc87d-6ad1-44df-8b4c-6d6b03e056c1.png">
+<img align="right" width="200" src="https://user-images.githubusercontent.com/35108858/128019377-071c7375-3778-4401-8112-35292548aaa8.png">
 
 >  Vulcain P is heavily based on Vulcain C, with an improved solid fuel second stage.
  
@@ -17,5 +17,6 @@
 
 ### First Stage
 * **KEREB-D "Agitator"**
-* **Knes Fairing (1.875m)**
+* **Adapter K-09375 "Both"**
+* **Adapter K-125 "Kiss"**
 * Heracles "Arcas" Stage
