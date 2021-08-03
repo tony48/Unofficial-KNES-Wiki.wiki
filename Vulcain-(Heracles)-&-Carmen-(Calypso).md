@@ -1,4 +1,4 @@
-<img align="center" width="1000" src="https://user-images.githubusercontent.com/35108858/128035898-411c5aca-ac7d-4cbc-a2e2-34aab945183c.png">
+<img align="center" width="1000" src="https://user-images.githubusercontent.com/35108858/128037147-37a2bbb4-6cba-45b1-a0f3-966508161fd8.png">
 
 ## Variants
 
