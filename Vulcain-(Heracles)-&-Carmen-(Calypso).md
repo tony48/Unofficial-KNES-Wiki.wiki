@@ -1,3 +1,5 @@
+<img align="center" width="800" src="https://user-images.githubusercontent.com/35108858/128035898-411c5aca-ac7d-4cbc-a2e2-34aab945183c.png">
+
 ## Variants
 
 | Launch Vehicle   | First Stage | Second Stage | Third Stage |
