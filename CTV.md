@@ -17,6 +17,7 @@
 ### Command Module
 * K06 "Arcas" Docking Port Jr.
 * ATV "Lemaitre" Nose Adapter (1.25 to 0.625 variant)
+* 3x Mk2-R Radial-Mount Parachute
 * Mk1-3 Command Pod (Stock)
 * Heat Shield (2.5m) (Stock)
 
