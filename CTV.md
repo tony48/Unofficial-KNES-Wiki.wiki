@@ -1,8 +1,13 @@
-<img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/129461715-929f6795-7476-4c2d-aa34-95ff9ffad296.png
+<img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/129461937-bcbf2296-00c9-4446-9a02-d9576226f04e.png
 ">
 
 > What if you take an ATV, and put an Apollo-like capsule in the front of it? The CTV, or Crew Transport Vehicle is a design proposed in 2008 by EADS Astrium (now Airbus Defence And Space) for a European crewed spacecraft.
 
+<br />
+<br />
+<br />
+<br />
+<br />
 
 # Basic Build Guide
 
@@ -12,13 +17,13 @@
 ">
 
 ### Command Module
-* Kane-11-PMX3 1.25m Parachute Mount
-  * Kane-11-PX3 Parachute
-* Kane-11-5 Advanced Command Pod
-* Kane-11-MSHS 2.5m Heat Shield
+* K06 "Arcas" Docking Port Jr.
+* ATV "Lemaitre" Nose Adapter (1.25 to 0.625 variant)
+* Mk1-3 Command Pod (Stock)
+* Heat Shield (2.5m) (Stock)
 
 ### Service Module
-* Kane-11 2.5m Capsule Decoupler
+* 2.5m Decoupler
 * ATV "Verne" Service Module
   * 4x ATV "Einstein" Solar Panel
   * 4x ATV "Maximin" Bottom RCS
