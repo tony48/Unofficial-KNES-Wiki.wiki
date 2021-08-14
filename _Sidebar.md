@@ -62,7 +62,7 @@
   * [IXV - SpaceRider (StarRider)](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/IXV---Space-Rider-(StarRider))
   * [StarWatcher](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/StarWatcher)
   * [Hermes](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Hermes)
-  * [CSTS](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/CSTS)
+  * [CTV](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/CTV)
 
 * [Cargo Vehicles](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Cargos)
   * [Minotaur](https://github.com/tony48/Unofficial-KNES-Wiki/wiki/Minotaur)
