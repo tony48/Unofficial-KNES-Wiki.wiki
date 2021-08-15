@@ -1,4 +1,4 @@
-<img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/129461937-bcbf2296-00c9-4446-9a02-d9576226f04e.png
+<img align="right" width="400" src="https://user-images.githubusercontent.com/35108858/129480553-132d3e1e-21a5-467a-b219-8e28e41068d1.png
 ">
 
 > What if you take an ATV, and put an Apollo-like capsule in the front of it? The CTV, or Crew Transport Vehicle is a design proposed in 2008 by EADS Astrium (now Airbus Defence And Space) for a European crewed spacecraft.
@@ -11,7 +11,7 @@
 
 
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/35108858/129461877-73803f0e-7e9b-492e-8e98-c26e5f1fca43.png
+<img align="right" width="300" src="https://user-images.githubusercontent.com/35108858/129480552-90e356a2-9335-4d85-b3e3-70657d5e9b8e.png
 ">
 
 ### Command Module
